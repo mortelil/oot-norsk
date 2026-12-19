@@ -1,0 +1,45 @@
+name: Teknisk feil
+description: Meld fra om en feil. Unngå personopplysninger og spillfiler.
+body:
+- type: textarea
+  id: felt-0
+  attributes:
+    label: Plattform og installasjonsmåte
+  validations:
+    required: true
+- type: textarea
+  id: felt-1
+  attributes:
+    label: Hvor oppstår feilen?
+  validations:
+    required: true
+- type: textarea
+  id: felt-2
+  attributes:
+    label: Slik gjenskaper jeg problemet
+  validations:
+    required: true
+- type: textarea
+  id: felt-3
+  attributes:
+    label: Forventet og faktisk resultat
+  validations:
+    required: true
+- type: input
+  id: felt-4
+  attributes:
+    label: Feilmelding uten personopplysninger
+  validations:
+    required: false
+- type: input
+  id: felt-5
+  attributes:
+    label: Oversettelsesversjon
+  validations:
+    required: true
+- type: input
+  id: felt-6
+  attributes:
+    label: Longshot-versjon
+  validations:
+    required: true

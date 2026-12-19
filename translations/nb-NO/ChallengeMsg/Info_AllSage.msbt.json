@@ -1,0 +1,23 @@
+{
+  "Name": "De fem vise våkner",
+  "Step01": "Sju år gikk. En ung mann ved navn Sheik dukket opp\ni Tidens tempel. Han fortalte om de vise som skulle\nvekkes i de fem templene. «De som helten vekker,\nskal binde ondskapen og la fredens lys skinne\nover verden igjen.»",
+  "Step01_NextAction": "Vekk de vise på disse stedene",
+  "Step01_NextActionContent_00": "{tag:0.3:0000}Dypt inne i skogen",
+  "Step01_NextActionContent_01": "{tag:0.3:0000}Høyt oppe på fjellet",
+  "Step01_NextActionContent_02": "{tag:0.3:0000}Under den vide innsjøen",
+  "Step01_NextActionContent_03": "{tag:0.3:0000}I den mørke graven",
+  "Step01_NextActionContent_04": "{tag:0.3:0000}I den nådeløse ørkensanden",
+  "Step01_00": "Link beseiret uhyret i Skogtempelet og vekket\nbarndomsvennen Saria som Skogens vokter.\nSheik venter nok på nytt i Tidens tempel.",
+  "Step01_00_NextAction": "Dra til {tag:0.3:0000}Tidens tempel{tag:0.3:ffff}.",
+  "Step01_00_01": "Link har beseiret uhyrer i templene og vekket to\nav de vise. Sheik venter nok på nytt i Tidens tempel.",
+  "Step01_00_01_NextAction": "Dra til {tag:0.3:0000}Tidens tempel{tag:0.3:ffff}.",
+  "Step01_00_02": "Link har beseiret uhyrer i templene og vekket tre\nav de vise. Sheik venter nok på nytt i Tidens tempel.",
+  "Step01_00_02_NextAction": "Dra til {tag:0.3:0000}Tidens tempel{tag:0.3:ffff}.",
+  "Step01_00_03": "Link beseiret Bongo Bongo i Skyggetempelet og\nvekket Impa som Skyggens vokter. Sheik venter\nnok på nytt i Tidens tempel.",
+  "Step01_00_03_NextAction": "Dra til {tag:0.3:0000}Tidens tempel{tag:0.3:ffff}.",
+  "Step01_01": "Sheik lærte Link {tag:201.0:0001ff01}Lysets preludium og viste ham\nhvordan han kan reise sju år tilbake i tid ved å\nsette Mestersverdet på plass i Tidens tempel.\n«Heltens skjebne er uløselig knyttet til det\nsverdet», sa Sheik. «Husk det.»",
+  "Step01_01_NextAction": "Vekk de vise på disse stedene",
+  "Step02": "Link har vært i alle templene og vekket fem av de\nvise. Rauru fortalte at noen vil møte Link og\nventer på ham i Tidens tempel.",
+  "Step02_NextAction": "Dra til {tag:0.3:0000}Tidens tempel{tag:0.3:ffff}.",
+  "Complete": "Link vekket de fem vise og vendte tilbake til\nTidens tempel. Der ventet Sheik, som viste seg\nå være Zelda, prinsessen av Hyrule.\n\n«Vi må gjøre slutt på demonkongens styre og på\nmørket han har ført over oss. Jeg må be om din\nhjelp enda en gang. Det er vår eneste utvei.»\n\nIdet Zelda ga Link lyspilene, runget Ganondorfs\nstemme gjennom tempelet. Så bortførte han henne."
+}

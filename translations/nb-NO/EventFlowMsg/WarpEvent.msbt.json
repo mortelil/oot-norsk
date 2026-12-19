@@ -1,0 +1,13 @@
+{
+  "Talk_00": "Bruke Farores vind og plassere et\nforflytningspunkt?",
+  "Talk_02": "Reis til følgende sted: {tag:2.24:210057617270506f696e745f4661726f726557696e642e4c6f636174696f6e4e616d65ffff}?",
+  "Talk_03": "Du kan ikke plassere et forflytningspunkt\nher.",
+  "Talk_04": "Du kan ikke plassere et forflytningspunkt\nutenfor et fangehull.",
+  "Talk_05": "Du kan ikke forflytte deg akkurat nå.",
+  "Talk_06": "Du kan ikke reise til en annen tid.",
+  "Talk_07": "For å forflytte deg med Farores vind må du\nplassere et forflytningspunkt.{tag:0.4}Da kan du reise til stedet der du har\nplassert punktet.",
+  "0000": "Plasser forflytningspunkt.",
+  "0001": "Erstatt forflytningspunkt.",
+  "0002": "Reis dit.",
+  "0003": "Avslutt."
+}

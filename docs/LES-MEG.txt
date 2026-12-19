@@ -1,0 +1,6 @@
+Norsk bokmål for Longshot
+Lukk spillet. Pakk ut ZIP-filen. Mappen oot-norsk skal inneholde
+mod.toml og languages. Legg til mappen med Longshots «mod add».
+Velg Norsk bokmål under Game language og start spillet på nytt.
+Eksempler for Windows og Linux, oppdatering og avinstallering:
+https://github.com/mortelil/oot-norsk/blob/main/docs/INSTALLASJON.md

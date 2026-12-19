@@ -1,0 +1,14 @@
+{
+  "Near_00": "Han er sikker på å tillate det!",
+  "Near_01": "Nekt igjen ...",
+  "Talk_00": "{tag:3.0:0f0000}{tag:4.0:0b004368617474696e675f303200}Så det var dere jeg hørte spille en okarina?{tag:0.4}Du har kanskje lagt merke til at lyden bærer\ngodt her.{tag:0.4}For eksempel vet vi alltid med én gang når\nnoen passerer gjennom vannfallet.",
+  "Talk_01": "{tag:3.0:0f0000}Har du noe å snakke med {tag:0.3:0000}kong Zora{tag:0.3:ffff} om, er han\nher oppe.{tag:0.4}Husk å følge hoffetiketten, så du ikke\nvirker uhøflig.",
+  "Talk_02": "{tag:3.0:0f0000}Har du noe å snakke med {tag:0.3:0000}kong Zora{tag:0.3:ffff} om, må du\nstå på forhøyningen når du snakker til ham.{tag:0.4}Selv barn må følge reglene når de snakker\nmed kongelige.",
+  "Talk_03": "{tag:3.0:0f0000}Har du noe å snakke med {tag:0.3:0000}kong Zora{tag:0.3:ffff} om, må du\ngå fram og snakke til ham fra forhøyningen.{tag:0.4}{tag:3.0:140100}Det som har skjedd i det siste, tynger\nkongen.{tag:0.4}Jeg har bedt om tillatelse til å stå foran\nvår skytsguddom ved {tag:0.3:0000}Zorakilden{tag:0.3:ffff} ...{tag:0.4}{tag:3.0:0f0000}{tag:4.0:030053616400}Men tankene hans virker å være overalt\nunntatt under kronen.",
+  "Talk_05": "{tag:3.0:0f0000}{tag:4.0:0b004368617474696e675f303000}Så det var dere jeg hørte spille en okarina?{tag:0.4}Du kan ha lagt merke til, lyden etterklang\ngodt her.{tag:0.4}For eksempel, vi vet alltid med én gang når\nnoen passerer gjennom vannfallet.",
+  "Talk_08": "{tag:3.0:0f0000}Har du noe å snakke med {tag:0.3:0000}kong Zora{tag:0.3:ffff} om, er han\nøverst i trappa.{tag:0.4}Så godt at han er seg selv igjen. Han har\nvært så distrahert i det siste.{tag:0.4}Han nektet meg gang på gang adgang til\n{tag:0.3:0000}Zorakilden{tag:0.3:ffff} ...{tag:0.4}{tag:3.0:140000}Men kanskje jeg snart kan spørre igjen ...",
+  "Talk_15": "{tag:3.0:0f0000}Du finner {tag:0.3:0000}kong Zora{tag:0.3:ffff} øverst i trappa. Men\nførst et lite varsel ...{tag:0.4}{tag:3.0:140100}Det som har skjedd i det siste, tynger\nkongen.{tag:0.4}Jeg har bedt om tillatelse til å stå foran\nvår skytsguddom ved {tag:0.3:0000}Zorakilden{tag:0.3:ffff} ...{tag:0.4}{tag:3.0:0f0000}{tag:4.0:030053616400}Men tankene hans virker å være overalt\nunntatt under kronen.",
+  "Talk_16": "{tag:3.0:0f0000}{tag:4.0:08004772656574696e6700}Hei, du med okarinaen.{tag:5.1} Tilbake igjen?",
+  "Mask_05": "{tag:0.2:5000}{tag:0.3:0100}{tag:3.0:050000}En maske, hm?{tag:5.1} Du vet, stillingen vi holder\nunder bønnen, er overraskende hard for\nkorsryggen ...{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Hva om jeg skjulte ansiktet med en maske i\nstedet for med finnene?",
+  "Mask_103": "{tag:0.2:5000}{tag:0.3:0100}{tag:3.0:000000}Hmm ...{tag:5.0} Hvor interessant ...{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Kanskje jeg kunne ha på meg noe som ligner\npå Jabu-Jabu?"
+}

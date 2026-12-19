@@ -1,0 +1,22 @@
+{
+  "Near_00": "Hva tror du?",
+  "Talk_00": "{tag:3.0:140000}{tag:4.0:0f0054616c6b506f7369746976655f303200}Å, hallo.{tag:5.1} Si, har du hørt om det er noe galt\nmed Jabu-Jabu?",
+  "Talk_01": "{tag:3.0:140000}Det er så merkelig.{tag:5.1} Jeg har gjentatte ganger\nspurt kong Zora om alt er bra, og han\ninsisterer på at alt er i orden.{tag:0.4}Men han vil heller ikke gi noen tillatelse\ntil å besøke kilden.",
+  "Talk_02": "{tag:3.0:140000}{tag:4.0:0700456173655f303100}Etter den fæle kuldeperioden er jeg bekymret\nfor Jabu-Jabus helse.",
+  "Talk_03": "{tag:3.0:140000}Jeg er bekymret for kong Zora også.{tag:0.4}Når ting er rolige, håper jeg han raskt vil\ngi oss tillatelse til å komme tilbake til\nZorakilden.{tag:0.4}Inntil han gjør det, vil vi tilby våre\nbønner her.",
+  "Talk_05": "{tag:3.0:120000}Kulden har gitt seg, men kanskje han er redd\nfor at Jabu-Jabu skal bli forkjølet av en av\noss?",
+  "Talk_06": "{tag:3.0:140000}{tag:4.0:06005361645f303000}Jeg har aldri kjent slik kulde!{tag:5.1} Finnene mine\nskjelver bare jeg tenker på det.",
+  "Talk_07": "{tag:3.0:140000}{tag:4.0:0f0054616c6b506f7369746976655f303200}Når livet roer seg litt, tror jeg han vil gi\noss tillatelse til å gå inn i kilden igjen.{tag:0.4}Inntil han gjør det, vil jeg be her.",
+  "Talk_08": "{tag:3.0:140000}{tag:4.0:080048617070795f303000}Det er nok takket være Jabu-Jabu at kulden\nhar gitt seg!",
+  "Talk_09": "{tag:3.0:120000}Jeg føler meg forferdelig til mote. Vi burde\nha beskyttet Jabu-Jabu, selv om det kostet\noss livet!",
+  "Talk_10": "{tag:3.0:120000}Men ... Vi var frosset fast.",
+  "Talk_11": "{tag:3.0:110000}{tag:4.0:0800416e6772795f303100}Å avbryte noens bønn? {tag:5.1}For en uhøflig\noppførsel.{tag:0.4}Jeg vil ikke ha bråk, så skal du te deg\ntåpelig, får du gjøre det utenfor.",
+  "Talk_12": "{tag:3.0:0f0000}Jeg er bare glad alle er OK.",
+  "Talk_13": "{tag:3.0:0f0000}{tag:4.0:06004c617567685300}Å! Er det derfor de snakket om å lage en\nhyliansk maske?",
+  "Talk_14": "{tag:3.0:0f0000}{tag:4.0:06004c617567685300}Du vet, jeg husker at jeg hørte det samme,\noh, omtrent sju år siden eller så?",
+  "Talk_17": "{tag:3.0:140000}Det er sannsynligvis sant. Men ...{tag:5.0} Jeg er\nganske sikker på at budbringeren fra\nkongedømmet Hyrule hjalp.",
+  "Talk_18": "{tag:3.0:140000}{tag:4.0:0700456173655f303100}Jeg lurer på hvorfor kong Zora ikke vil gi\ntillatelse til å besøke Zorakilden ...",
+  "Talk_19": "{tag:3.0:140000}Kongens personlige tjenestemann fortalte meg\nat det var prinsesse Rutos kjæreste som\nreddet oss.",
+  "Mask_05": "{tag:0.3:0100}{tag:0.2:5000}{tag:3.0:000000}Armen min er så sliten.{tag:5.1} Uff, jeg trenger en\npause, men jeg vil ikke være den første til\nå slutte å be.{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Sannelig, hvor lenge skal han fortsette å\nbe?{tag:5.1} Bare han ville slutte å be.{tag:5.1} Bare han\nsnart ville slutte!",
+  "Mask_05_1": "{tag:0.3:0100}{tag:0.2:5000}{tag:3.0:000000}Jeg hørte at slottsbyen ble angrepet. Jeg\nville si det er gode odds denne fyren var\nbak det.{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Jeg ...{tag:5.2}Det er nok best om jeg ikke blir\ninvolvert."
+}

@@ -1,0 +1,18 @@
+{
+  "Name": "Malons venn",
+  "GuideToLonLonRanch": "Da Link traff Malon igjen, ba hun ham komme\npå besøk til Lon Lon-gården.",
+  "GuideToLonLonRanch_NextAction": "Dra til {tag:0.3:0000}Lon Lon-gården{tag:0.3:ffff}.",
+  "GuideToLonLonRanchAdult": "En voksen Malon fortalte Link om vennen sin, en hest\nsom het Epona. «Epona gir gjerne en gammel venn en\nridetur.»",
+  "GuideToLonLonRanchAdult_NextAction": "Bli venn med {tag:0.3:0000}Epona{tag:0.3:ffff}.",
+  "ReadyForGetEponaSong": "Link stakk innom Lon Lon-gården. Han møtte Malon\nigjen, og hun presenterte ham for vennen sin, den\nunge hesten Epona. Epona er lettskremt, men en viss\nsang får henne til å slappe av.",
+  "ReadyForGetEponaSong_NextAction": "Spill en sang sammen med {tag:0.3:0000}Malon{tag:0.3:ffff}.",
+  "AfterGetEponaSong": "Malon lærte Link {tag:201.0:0000ff01}Eponas sang, og da Epona hørte den,\nså hun ut til å bli glad i Link. Malon sa at han\nskulle få ri på Epona når den lille hesten ble\nstørre.",
+  "AfterGetEponaSong_NextAction": "Gled deg til {tag:0.3:0000}Epona{tag:0.3:ffff} blir stor.",
+  "ReadyForGambleRace": "Det hadde gått en god stund da Link vendte tilbake\ntil Lon Lon-gården og fant den helt forandret. Ingo\nser ut til å ha overtatt gården en gang i løpet av de\nsiste sju årene. Hvordan kunne det ha skjedd?",
+  "ReadyForGambleRace_NextAction": "Undersøk {tag:0.3:0000}Ingos gård{tag:0.3:ffff}.",
+  "AfterTalkMalon": "Ifølge Malon har Ingo tenkt å selge Epona. «En hest\nsom ikke lystrer, får ikke bo her!» hevder han.",
+  "AfterTalkMalon_NextAction": "Finnes det en måte å redde {tag:0.3:0000}Epona{tag:0.3:ffff} på?",
+  "AfterWonGambleRace": "Link vant Epona da han veddet mot Ingo i et hesteløp.\nDet falt ikke i god jord hos den selvopptatte Ingo,\nsom låste Link og Epona inne på banen.",
+  "AfterWonGambleRace_NextAction": "{tag:0.3:0000}Røm{tag:0.3:ffff} sammen med Epona.",
+  "Complete": "Link møtte Epona igjen etter sju år. Han spilte\n{tag:201.0:0000ff01}Eponas sang, melodien Malon lærte ham, og fant\ntilbake til Epona. Ingo utfordret Link til å vedde på\net hesteløp. Link og Epona vant, men den sinte Ingo\nlåste dem inne på banen. De hoppet over gjerdet,\nflyktet fra Ingos gård og kom enda nærmere hverandre."
+}

@@ -1,0 +1,8 @@
+{
+  "Talk00": "{tag:3.0:110000}{tag:4.0:1000536f6c646965725f436f657263696f6e00}Hei!{tag:5.1} Vis litt folkeskikk!",
+  "Talk01": "{tag:3.0:110000}{tag:4.0:1000536f6c646965725f436f657263696f6e00}Slutt med det der!{tag:5.1} Har du glemt hvor du er?!",
+  "Talk02": "{tag:3.0:110000}{tag:4.0:1000536f6c646965725f436f657263696f6e00}Hvem der?!{tag:5.1} Hvem er det som kaster ting?",
+  "Talk03": "{tag:3.0:110000}{tag:4.0:1000536f6c646965725f436f657263696f6e00}Hei!{tag:5.1} Alt til sin tid! Her og nå passer det\nsvært dårlig med slike leker!",
+  "Talk04": "{tag:0.2:5000}{tag:3.0:110100}Hmf!{tag:0.4}{tag:0.2:5000}Vi kan jo ikke sette prinsessen i fare,{tag:5.1}\nså du slipper straff{tag:5.0} denne gangen.",
+  "Talk05": "{tag:0.2:5000}{tag:3.0:110100}Hvis det skjer fru Impa noe, får jeg trøbbel.\nSå du slipper straff ...{tag:5.1} denne gangen!"
+}

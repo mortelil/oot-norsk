@@ -1,0 +1,16 @@
+{
+  "Near_00": "Jeg vil være gylden!",
+  "0000": "Et gullskjell?",
+  "0001": "Ha det!",
+  "Talk_02": "{tag:3.0:0f0000}Vi forteller en historie om at de som viser\nseg verdige, blir badet i en gyllen glød.{tag:0.4}Zoraer som mestrer dykking, skal visst bli\ndekket av {tag:0.3:0000}gullskjell{tag:0.3:ffff}!{tag:0.4}Heh, ærlig talt tror de fleste av oss at det\nbare er en gammel legende. Jeg trodde heller\nikke på det før.{tag:0.4}{tag:3.0:100000}{tag:4.0:0c0054616c6b506f73697469766500}Men så så jeg et!{tag:5.1} Ja! Jeg så et {tag:0.3:0000}gullskjell{tag:0.3:ffff}!{tag:0.4}Mannen som driver fiskedammen ved\n{tag:0.3:0000}Hyliasjøen{tag:0.3:ffff}, viste meg det!{tag:0.4}Nå som jeg vet at det går an å bli gyllen,\ntrener jeg så hardt jeg kan!",
+  "Talk_04": "{tag:3.0:0f0000}Mannen ved Hyliasjøen viste meg {tag:0.3:0000}gullskjellet{tag:0.3:ffff}\nhan har der.{tag:5.1} Det var utrolig!{tag:0.4}Vi zoraer forteller en historie om at de som\nviser seg verdige, blir badet i en gyllen\nglød.{tag:0.4}{tag:4.0:08005468696e6b5f303000}Du, jeg føler skjellene mine har begynt å\nbli gylne i det siste. Litt mer øving, så\nskinner jeg virkelig.{tag:0.4}Jeg skal nok få det til. Vi zoraer er\nmestere i svømmekunsten!",
+  "Talk_05": "{tag:3.0:130000}Hvaaa?!{tag:5.1} Du har et gullskjell?!{tag:0.4}Utrolig. Jeg har ikke klart å skaffe meg et,\nog jeg som er zora!{tag:0.4}{tag:3.0:120000}Ugh ...{tag:5.0} Vel ...{tag:5.1} Samme det.{tag:0.4}{tag:3.0:0f0100}Jeg prøver å bli helt gyllen, ikke bare å få\nett gullskjell.",
+  "Talk_06": "{tag:3.0:120000}Hva i all verden vil en hylianer med et\ngullskjell meg?{tag:0.4}{tag:3.0:0f0100}Beklager. Bare overse meg ...{tag:5.1}Målet mitt er å\nbli helt gyllen.{tag:0.4}Bruk gullskjellet godt, min venn.",
+  "Talk_08": "{tag:3.0:130000}D ...{tag:5.1}du ...{tag:5.1} Fryser du ikke?{tag:0.4}Jeg holder ut kulden fordi jeg vil bli\nverdig til gullskjellet, men du ...",
+  "Talk_09": "{tag:3.0:0f0000}Vil du høre om gullskjellet?{tag:0.4}Utmerket!{tag:5.0}Jeg skal forklare alt. Nå da, blant\noss zoraer ...",
+  "Talk_13": "{tag:0.2:5000}{tag:3.0:0f0000}{tag:4.0:040059656c6c00}Det er kaldt, men jeg holder ut ... Jeg holder\nut ...{tag:5.1} Hvis jeg ikke gjør det, hvordan skal\njeg ellers få et {tag:0.3:0000}gullskjell{tag:0.3:ffff}?",
+  "Talk_14": "{tag:3.0:100000}{tag:4.0:06004c617567684c00}Farvel!",
+  "Talk_15": "{tag:3.0:0f0000}Hæ? Er du så interessert? Vel ...{tag:0.4}Vi zoraer forteller en historie om at de som\nviser seg verdige, blir badet i en gyllen\nglød.{tag:0.4}Zoraer som mestrer dykking, skal visst bli\ndekket av {tag:0.3:0000}gullskjell{tag:0.3:ffff}.{tag:0.4}{tag:4.0:0c0054616c6b506f73697469766500}Ærlig talt tror de fleste av oss at det bare\ner en gammel legende. Jeg trodde heller ikke\npå det før.{tag:0.4}Men så så jeg et!{tag:5.1} Ja! Jeg så et {tag:0.3:0000}gullskjell{tag:0.3:ffff}!{tag:0.4}Mannen som driver fiskedammen ved\n{tag:0.3:0000}Hyliasjøen{tag:0.3:ffff}, hadde det!{tag:0.4}Nå som jeg vet at det går an å bli gyllen,\ntrener jeg så hardt jeg kan!",
+  "Mask_01": "{tag:4.0:06004c617567685300}Du har mer igjen for å konsentrere deg om\nferdighetene dine enn om stilen.",
+  "Mask_05": "{tag:0.3:0100}{tag:0.2:5000}Ærlig talt bryr jeg meg ikke om å mestre\nsvømmingen.{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Jeg tror bare jeg ville sett skikkelig tøff\nut med gylne skjell."
+}

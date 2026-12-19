@@ -1,0 +1,13 @@
+{
+  "Near_01": "Forbannede tømrere ...",
+  "Talk_00": "{tag:3.0:0f0000}Jeg kan fremdeles ikke tro at hun ga en\nhylianer lov til å gå inn på festningen ...{tag:0.4}Selv tømrerne vi hyret, fikk ikke komme\nlenger enn til dalen.{tag:0.4}{tag:3.0:120000}Når den mektige Ganondorf får høre om dette\n...{tag:0.4}tviler jeg på at selv 100 runder rundt\nørkenen vil være nok som bot.",
+  "Talk_05": "{tag:3.0:0f0000}Driver du fremdeles og slentrer rundt på\nfestningen ...",
+  "Talk_09": "{tag:3.0:0f0000}Tømrerne burde ha holdt hodet nede, reparert\nbrua og dratt videre.{tag:0.4}I stedet prøvde de å snike seg inn på\nfestningen!{tag:0.4}Hadde den mektige Ganondorf vært her, skulle\nde vært heldige om de slapp unna med hodet i\nbehold.{tag:0.4}{tag:3.0:110000}Du har kanskje kapteinens godkjenning nå,\nmen tar du ett skritt utenfor streken, låser\njeg deg inne til du bare er bein igjen!",
+  "Talk_15": "{tag:3.0:0f0100}Uansett hvilke tillatelser du har fått, må\ndu forsvinne så snart oppgaven er over.{tag:5.2}\nFort.{tag:0.4}Får den mektige Ganondorf noen gang høre at\nvi gjorde noe så tåpelig som å be en\nhylianer om hjelp ...{tag:0.4}finnes det nok ikke noe sted i verden som\nkan redde de involverte fra vreden hans.",
+  "Mask_05": "{tag:0.3:0100}{tag:0.2:5000}Den mektige Ganondorf har vært borte en god\nstund ... I slike tider pleier han å dukke opp\nfra intet ...{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Hver gang jeg ser denne hylianeren ... blir\njeg kald helt inn i margen.",
+  "Mask_100": "{tag:3.0:110100}{tag:4.0:0800416e6772795f303200}Jeg klarer bare å tenke på hvilke redsler\nden mektige Ganondorf vil utsette oss for\nnår han får vite om DEG!",
+  "Mask_103": "Men du kunne ikke brydd deg mindre, hva?!{tag:5.1} Ta\nav deg den latterlige masken og få gjort det\ndu kom hit for!",
+  "Mask_104": "Men du kunne ikke brydd deg mindre, hva?! {tag:5.1}Ta\nav deg de latterlige brillene og få gjort\ndet du kom hit for!",
+  "Mask_105": "Du kunne ikke brydd deg mindre, hva?! {tag:5.1}Ta av\ndeg den ufølsomme masken og få gjort det du\nkom hit for!",
+  "Mask_108": "Du kunne ikke brydd deg mindre, hva?! {tag:5.1}Ta av\ndeg den barnslige hua og få gjort det du kom\nhit for!"
+}

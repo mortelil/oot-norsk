@@ -1,0 +1,19 @@
+{
+  "Near_00": "Storebror er fortsatt ikke tilbake ...",
+  "Talk_00": "{tag:3.0:0f0100}{tag:4.0:0e005175657374696f6e4e6f726d616c00}Jeg kan ...{tag:5.0}virkelig dra?{tag:5.1} Tusen takk!{tag:5.0} Goro!",
+  "Talk_01": "Vent ...{tag:5.1} Er ikke du ...{tag:5.0}ungen som fikk bukt\nmed dodongoene i sin tid?{tag:0.4}{tag:3.0:000000}Hvordan havnet du her?",
+  "Talk_03": "{tag:3.0:120000}Beklager at jeg ikke er til stort hjelp ...{tag:0.4}{tag:3.0:000100}Men vær så snill og hjelp storebror Darunia\nog redd vennene mine!{tag:5.0} Goro!",
+  "Talk_04": "{tag:3.0:030000}{tag:4.0:0900536869766572696e6700}Alt blir bra ...{tag:5.1} Storebror Darunia redder oss\nsnart ...",
+  "Talk_05": "{tag:3.0:030000}{tag:4.0:0900536869766572696e6700}Skal vi bli spist?{tag:5.1} Jeg skjønner godt at man\nvil spise,{tag:5.0} men jeg vil helst ikke bli spist\nselv!",
+  "Talk_06": "{tag:3.0:130100}{tag:4.0:090053757270726973654d00}Hva?!{tag:5.0} Storebror Darunia sendte deg og gikk\nså selv i forveien for å møte den onde\ndragen?!{tag:0.4}{tag:3.0:0f0100}I så fall,{tag:5.0} goro,{tag:5.0} skynd deg og hjelp\nstorebror!",
+  "Talk_07": "{tag:4.0:090053757270726973654d00}H-{tag:5.0}Hæ?",
+  "Talk_10": "{tag:3.0:140000}{tag:4.0:0e005175657374696f6e4e6f726d616c00}Du så storebror der borte, ikke sant?{tag:0.4}Hm ... Du kommer deg vel ikke over kløften ved\nå hoppe.",
+  "Talk_11": "{tag:3.0:000000}Kanskje hvis du løsnet steinstolpen som\nhenger fra taket, kunne du ...{tag:5.1}bruke den?",
+  "Talk_100": "{tag:3.0:100000}Helten vår er tilbake!{tag:5.1} Velkommen hjem, goro!{tag:0.4}Da vi ble fanget, trodde jeg det var ute med\noss ...{tag:0.4}Men nå er vi frie og kan passe på Goronbyen\ntil storebror Darunia er tilbake!",
+  "Talk_101": "{tag:3.0:100000}Vi passer på Goronbyen til storebror kommer\ntilbake!",
+  "Talk_102": "{tag:3.0:100000}Vi klarer oss her mens storebror er borte.{tag:5.0}\nBare overlat det til oss!",
+  "Talk_103": "{tag:0.2:5000}{tag:3.0:030000}Men likevel ...{tag:5.0}er jeg bekymret for at\nstorebror ikke er tilbake ennå.{tag:5.1}\nForhåpentligvis kommer han snart hjem.",
+  "Talk_104": "{tag:0.2:5000}{tag:3.0:030000}Likevel ...{tag:5.0}er det for stille uten storebror\nher.{tag:5.1} Jeg håper han snart kommer hjem.",
+  "Mask_00": "{tag:3.0:100100}Du er pyntet til fest, hva?{tag:5.1} Ha på deg det på\ndansen vi skal holde når vi ønsker storebror\nhjem!",
+  "Mask_05": "{tag:0.3:0100}{tag:0.2:5000}Jeg syntes jeg hørte at storebror gikk for å\nslåss mot den onde dragen mens vi alle satt\nfanget ...{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Han hadde tenkt seg hjem etterpå ...{tag:5.1} Hadde han\nikke?"
+}

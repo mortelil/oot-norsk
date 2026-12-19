@@ -1,0 +1,12 @@
+{
+  "Talk_00": "{tag:3.0:0f0000}{tag:4.0:06004e6f7469636500}Er dette gravvokterens {tag:0.3:0000}dagbok{tag:0.3:ffff}?{tag:5.1}",
+  "Talk_05": "{tag:3.0:0f0000}Det ser ut som gravvokterens {tag:0.3:0000}dagbok{tag:0.3:ffff}.{tag:5.1}",
+  "Talk_01": "{tag:1.2}Måned 〇, dag ×{tag:0.4}{tag:1.2}Ingen kunder til {tag:0.3:0000}den spennende\ngraveturen{tag:0.3:ffff} i dag heller ... Kanskje jeg\nreklamerer for lite?{tag:0.4}{tag:1.2}Folk kunne ha fått {tag:0.3:0000}rupier{tag:0.3:ffff} ... Så mange rupier.",
+  "Talk_02": "{tag:1.2}Måned 〇, dag △{tag:0.4}{tag:1.2}Hele rupi-greia begynte å bli litt kjedelig,\nså jeg har gjort klar noen {tag:0.3:0000}steder med litt\nmer spenning{tag:0.3:ffff}!{tag:0.4}{tag:1.2}Hvem vet hva du graver opp? Spennende!",
+  "Talk_03": "{tag:1.2}Måned 〇, dag □{tag:0.4}{tag:1.2}Jeg lente meg mot en gravstein for å hvile\nlitt, og så {tag:0.3:0000}flyttet {tag:0.3:ffff}den på seg ...{tag:0.4}{tag:1.2}Men jeg satte den pent på plass igjen. Jeg\ntåler ikke at ting står feil.",
+  "1001": "Slutten.",
+  "1008": "Les.",
+  "1002": "Ikke les.",
+  "1007": "Fortsett lesingen.",
+  "1006": "Slutt å lese."
+}

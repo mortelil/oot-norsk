@@ -1,0 +1,15 @@
+{
+  "0005": "Jeg vil slutte.",
+  "0006": "Glem det.",
+  "Talk_00": "{tag:3.0:0f0100}{tag:4.0:06004e6f7469636500}{tag:0.2:5000}V-velkommen inn ...{tag:5.0} Eh, jeg mener ...{tag:0.4}{tag:3.0:100000}Velkommen til Hyrules berømte {tag:0.3:0000}skytebane{tag:0.3:ffff},{tag:5.1} et\nsted for folk som setter pris på en\nskikkelig ferdighetsprøve!{tag:0.4}Vi har flyttet fra Slottsbyen og åpnet igjen\ni Kakariko—{tag:5.0}med forbedringer!",
+  "Talk_01": "{tag:3.0:100000}Velkommen til Kakarikos nye trekkplaster,\n{tag:0.3:0000}skytebanen{tag:0.3:ffff}—{tag:5.1}et sted for folk som setter pris\npå en skikkelig ferdighetsprøve!",
+  "Talk_04": "{tag:3.0:100000}Du får et større {tag:0.3:0000}kogger{tag:0.3:ffff} av meg!",
+  "Talk_05": "{tag:3.0:0f0000}Ble du fristet av løftet om en premie?{tag:5.1} Åh,\net nytt {tag:0.3:0000}kogger{tag:0.3:ffff} ...",
+  "Talk_06": "{tag:3.0:000000}Jeg skal gi deg noen piler,{tag:5.0} så du trenger\nikke å bruke noen av dine egne.",
+  "Talk_07": "{tag:3.0:0f0000}Jeg har gitt deg 15 piler å leke med,{tag:5.1} så\nikke bekymre deg om å bruke noen av dine\negne.",
+  "Talk_14": "{tag:3.0:030000}{tag:4.0:06005361645f303100}Uh-oh.{tag:5.1} Det var den siste av pilene dine.",
+  "Talk_16": "{tag:3.0:030000}Beklager. Men du kan ikke ta med disse\npilene ut fra banen.",
+  "Talk_60": "{tag:3.0:110100}Gjestene som ikke vet å oppføre seg, får gå\n...{tag:5.1}og lære seg folkeskikk.",
+  "Talk_70": "{tag:3.0:0f0100}{tag:4.0:0e005175657374696f6e4e6f726d616c00}Hæ?{tag:5.1} Har du ...{tag:5.0}aldri brukt en {tag:0.3:0000}bue{tag:0.3:ffff} før?{tag:0.4}Du må kunne bruke en bue for å spille dette\nspillet.{tag:5.1} Tren litt og kom tilbake.",
+  "Talk_71": "{tag:3.0:120100}...{tag:5.1}{tag:4.0:06005361645f303100}Du kan spørre så mange ganger du vil,{tag:5.0} sir,{tag:5.0}\nmen jeg kan fortsatt ikke la deg spille.{tag:0.4}Du trenger å vite hvordan du bruker en {tag:0.3:0000}bue{tag:0.3:ffff}\nfor å spille dette spillet.{tag:5.1} Ok?"
+}

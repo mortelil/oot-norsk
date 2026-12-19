@@ -1,0 +1,12 @@
+{
+  "Name": "Mørkets skapning",
+  "GoToDungeon": "Skapningen som angrep Kakariko, dro mot\nSkyggetempelet, der Impa er. Sheik sa at Link trenger\n{tag:0.3:0000}sannhetens øyne{tag:0.3:ffff} for å håndtere fellene i tempelet.\n«Det er et spor etter dem et sted i landsbyen», sa\nhan.",
+  "GoToDungeon_NextAction": "Finn {tag:0.3:0000}sannhetens øyne{tag:0.3:ffff}.",
+  "GotGlassTruth": "Skapningen som angrep Kakariko, dro mot\nSkyggetempelet. Sheik sa at inngangen er «dypt inne\npå gravplassen» i utkanten av landsbyen. «Den eneste\nveien dit er med {tag:201.0:0001ff01}Skyggens nocturne», sa han.",
+  "GotGlassTruth_NextAction": "Dra til {tag:0.3:0000}Skyggetempelet{tag:0.3:ffff}.",
+  "GetGlassTruth": "Link fikk tak i sannhetens øyne, som trengs for å\noppdage fellene i Skyggetempelet. Om hvor tempelet\nligger, sa Sheik «Den eneste veien dit er med\n{tag:201.0:0001ff01}Skyggens nocturne. Husk det.»",
+  "GetGlassTruth_NextAction": "Dra til {tag:0.3:0000}Skyggetempelet{tag:0.3:ffff}.",
+  "MeetBoss": "Link fulgte etter skapningen som angrep Kakariko, og\ngikk inn i Skyggetempelet. Sheik sa at Link trenger\n{tag:0.3:0000}sannhetens øyne{tag:0.3:ffff} for å håndtere fellene i tempelet.",
+  "MeetBoss_NextAction": "Utforsk {tag:0.3:0000}Skyggetempelet{tag:0.3:ffff}.",
+  "Complete": "Flammene herjet i Kakariko. Etter at Link og Sheik\nkjempet mot Bongo Bongo, skapningen som angrep\nlandsbyen, flyktet den til Skyggetempelet, dit Impa\nhadde dratt tidligere. Etter å ha beseiret Bongo\nBongo i Skyggetempelet møtte Link Impa igjen i De\nvises sal. Hun hadde våknet som Skyggens vokter. «Jeg\nstoler på at du tar deg av hennes høyhet», sa Impa og\nbetrodde Link både Skyggens medaljong og oppgaven med\nå beskytte prinsesse Zelda."
+}

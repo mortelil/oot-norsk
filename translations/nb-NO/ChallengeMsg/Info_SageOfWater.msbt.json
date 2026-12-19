@@ -1,0 +1,18 @@
+{
+  "Name": "Katastrofe i Zorariket",
+  "Step00": "Link besøkte Hyliasjøen og fant den uttørket og veien\ntil Zorariket sperret av tykk is. Er Zorariket i\ntrøbbel?",
+  "Step00_NextAction": "Undersøk {tag:0.3:0000}Zorariket{tag:0.3:ffff}.",
+  "Step01": "Link kom til Zorariket og fant det innhyllet i en\nuhyggelig kulde, helt annerledes enn for sju år\nsiden. Hva kunne ha skjedd?",
+  "Step01_NextAction": "Undersøk hva som har skjedd i {tag:0.3:0000}Zorariket{tag:0.3:ffff}.",
+  "Step03": "Zorariket var innhyllet i en uhyggelig kulde. Link\nfulgte den iskalde luftstrømmen inn i riket og fant\nut at den kom fra Ishulen.",
+  "Step03_NextAction": "Undersøk {tag:0.3:0000}Ishulen{tag:0.3:ffff}.",
+  "Step04": "Dypt inne i Ishulen sa Sheik til Link «Det er\nmonsteret i Vanntempelet som har fått Zorariket til å\nfryse.» Der trenger han evnene til en zora. «Snakk\nmed kong Zora for å få hjelp», sa Sheik.",
+  "Step04_NextAction": "Møt {tag:0.3:0000}kong Zora{tag:0.3:ffff}.",
+  "Step05": "Link reddet kong Zora fra isen. Ifølge Sheik, som\nLink møtte i Ishulen, ville Vannets serenade føre\nLink «til Vanntempelets område». Der ville Link finne\nårsaken til isen som dekker Zorariket.",
+  "Step05_NextAction": "Dra til {tag:0.3:0000}Vanntempelet{tag:0.3:ffff}.",
+  "Step06": "Sheik sa «Det er monsteret i Vanntempelet som har\nfått Zorariket til å fryse.» Med jernstøvlene han\nfikk i Ishulen, kom Link inn i tempelet fra bunnen av\nHyliasjøen.",
+  "Step06_NextAction": "Utforsk {tag:0.3:0000}Vanntempelet{tag:0.3:ffff}.",
+  "Step07": "Sheik sa «Det er monsteret i Vanntempelet som har\nfått Zorariket til å fryse.» Der inne møtte Link Ruto\nigjen. Hun sa «Jeg ber deg, som din trolovede, vær så\nsnill, hjelp meg igjen.»",
+  "Step07_NextAction": "Utforsk {tag:0.3:0000}Vanntempelet{tag:0.3:ffff}.",
+  "Complete": "Zorariket frøs til og fanget zoraene i isen. Link\nfulgte kulden til Ishulen, der Sheik fortalte ham at\net monster i Vanntempelet var skyld i det. Etter\nseieren over monsteret Morpha i tempelet våknet Ruto\nsom Vannets vokter og ventet på Link i De vises sal.\nHun betrodde Link Vannets medaljong og sa «Vær så\nsnill, hvis du ser Sheik, takk ham fra meg. Nå er det\nopp til deg ... Link.»"
+}

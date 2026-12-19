@@ -1,0 +1,23 @@
+{
+  "Near_04": "Jeg kan slappe av ...",
+  "Near_05": "Når kommer Mido tilbake?",
+  "Talk_04": "{tag:3.0:000000}{tag:4.0:0b004772656574696e675f303100}Du dukket opp på et bra tidspunkt!",
+  "Talk_104": "{tag:3.0:100000}Jeg lurer på om Saria og Mido har det bra.{tag:5.1}\nHåper de snart kommer tilbake og ser at\nskogen er som før igjen.",
+  "Talk_106": "{tag:3.0:100000}Jeg håper Saria og Mido kommer hjem snart.{tag:5.1}\nÅ! Jeg må rydde opp før de kommer tilbake.",
+  "Talk_107": "Du vet det kanskje ikke, men for litt siden\nvar denne skogen full av monstre.{tag:0.4}{tag:3.0:010000}Jeg fant meg et godt gjemmested, da. {tag:5.1}De\nhadde ingen sjanse til å finne meg.{tag:0.4}{tag:3.0:100000}Men nå ser det ut som alle har løpt sin vei!",
+  "Talk_108": "{tag:3.0:140100}Vi venter alle på at Saria og Mido skal\nkomme tilbake.{tag:0.4}{tag:4.0:08005468696e6b5f303100}De bruker lang tid ...",
+  "Mask_01": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva er det med masken? {tag:5.1}Prøver du å se søt ut\nmed det?",
+  "Mask_02": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva er det med masken? {tag:5.1}Prøver du å se ut som\net farlig monster?",
+  "Mask_03": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva er det med masken?{tag:5.1} Prøver du å skremme\nmeg?",
+  "Mask_04": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva er det med huen? {tag:5.1}Det er ... Vel, det er\nganske søtt.",
+  "Mask_05": "{tag:0.3:0100}{tag:0.2:5000}Så snart jeg har spart opp nok rupier, får\njeg lyst til å bruke alle!{tag:5.1} Men det er jo\nsløsing! {tag:5.1}Jeg må slutte med det ...",
+  "Mask_06": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva er det med masken? {tag:5.1}Den ser veldig ...vennlig\nut, tror jeg?",
+  "Mask_07": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva er det med masken? {tag:5.1}Håper du den får deg\ntil å se ekstra smart ut eller noe?",
+  "Mask_08": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva er det med masken? {tag:5.1}Håper du den får folk\ntil å slappe av?",
+  "Mask_09": "{tag:3.0:000000}Er du ikke voksen? Er du ikke litt for\ngammel til å leke liksom?",
+  "Mask_10": "{tag:3.0:0f0100}{tag:4.0:09004e6f746963655f303100}Ååå ... {tag:5.1}Det føles som om masken kan lese\ntankene mine.",
+  "Mask_101": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva er det med masken? {tag:5.1}Håper du den gjør\nfolk mindre mistenksomme overfor deg?",
+  "Mask_102": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}For en underlig maske. {tag:5.1}Den ligner veldig på\nen venn som pleide å bo her ...",
+  "Mask_103": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Er det en populær maske utenfor skogen?",
+  "GlassTruth": "{tag:3.0:0f0100}{tag:4.0:0b004772656574696e675f303000}Hva skjer med øynene dine?{tag:5.1} Å! {tag:5.1}Er det kult å\nbruke dem utenfor skogen, kanskje?"
+}

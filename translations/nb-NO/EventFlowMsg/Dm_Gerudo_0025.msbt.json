@@ -1,0 +1,21 @@
+{
+  "Dm_Gerudo_0025_0000": "{tag:3.0:0f0100}Så ...{tag:5.1}{tag:4.0:0f0054616c6b506f7369746976655f303200} Du leter etter tempelet, er du?",
+  "Dm_Gerudo_0025_0004": "{tag:4.0:0f0054616c6b506f7369746976655f303100}Ikke bekymre deg ...{tag:5.1} Du kan la sverdet bli i\nslira, hylianer.{tag:5.1} Du er trygg ...{tag:5.1}foreløpig.",
+  "Dm_Gerudo_0025_0005": "{tag:3.0:010000}Jeg er kapteinen på denne festningen.{tag:0.4}I alle mine dager{tag:5.1} hadde jeg aldri trodd at\nnoen som deg skulle beseire en gerudo.\nImponerende gjort.{tag:0.4}Det du spurte tømreren om ...{tag:5.1} Du vil ha fri\npassasje til tempelet, ikke sant?",
+  "Dm_Gerudo_0025_0016": "{tag:3.0:000000}{tag:4.0:0f0054616c6b506f7369746976655f303000}Da ...{tag:5.1}kan du og jeg kanskje gjøre en avtale.{tag:0.4}Det er enkelt, egentlig.{tag:5.1} Du gjør det jeg ber\nom, så får du noe igjen ... {tag:5.2}Hva sier du?",
+  "Dm_Gerudo_0025_0009": "{tag:3.0:010000}{tag:4.0:09004c617567684d5f303100}Er du virkelig interessert? Det var godt å\nhøre ...{tag:0.4}{tag:3.0:000000}Vi gerudoer kjenner stedet du søker, godt.{tag:0.3:0000}{tag:5.1}{tag:0.3:ffff}Vi\nkaller det {tag:0.3:0000}Åndetempelet{tag:0.3:ffff}.",
+  "Dm_Gerudo_0025_0006": "{tag:3.0:0f0100}{tag:4.0:0f0054616c6b506f7369746976655f303000}Går du med på å hjelpe meg, skal jeg {tag:0.3:0000}åpne\nporten til ørkenen{tag:0.3:ffff} for deg, så du kommer deg\ntil tempelet.{tag:0.4}Men jeg må advare deg ...{tag:5.1}Ørkenen vår er\nfryktelig. {tag:5.1}Med sandstormene og kvikksanden\ner livet ditt i konstant fare.{tag:0.4}{tag:4.0:0700456173655f303100}Men skal jeg dømme etter hvor flink du er\ntil å kjempe,{tag:5.1}tror jeg du kan klare det hvis\ndu prøver.{tag:0.4}I alle fall ...{tag:5.1}håper jeg det.",
+  "Dm_Gerudo_0025_0007": "{tag:3.0:0f0100}{tag:4.0:0f0054616c6b506f7369746976655f303100}For en tid siden{tag:5.0} dro vår høyt aktede leder,\n{tag:0.3:0000}Nabooru{tag:0.3:ffff}, til Åndetempelet. Hun har vært\nsavnet siden.{tag:0.4}Jeg kan ikke lede folket vårt slik hun kan ...{tag:5.1}\nOg vi har lidd mye under fraværet hennes.{tag:0.4}{tag:4.0:08005468696e6b5f303100}Det jeg ber om, er enkelt.{tag:5.1}Du skal nå\ntempelet{tag:5.0}og finne ut hva som skjedde med\nNabooru.{tag:0.4}Vær så snill ...{tag:5.1}Si at du vil gjøre det.",
+  "Dm_Gerudo_0025_0008": "{tag:3.0:0f0100}{tag:4.0:0f0054616c6b506f7369746976655f303100}Har vi en avtale, hylianer?",
+  "Dm_Gerudo_0025_0010": "{tag:3.0:040000}{tag:4.0:11005175657374696f6e4e6f726d616c5f303000}Virkelig?{tag:5.1} Men uten oss kommer du deg aldri\ntil ørkenen, langt mindre til tempelet.",
+  "Dm_Gerudo_0025_0011": "{tag:3.0:000000}La oss takke ja, Link!{tag:5.1} Vi må til det\ntempelet.",
+  "Dm_Gerudo_0025_0012": "{tag:3.0:010000}{tag:4.0:0f0054616c6b506f7369746976655f303100}Vennligst, vil du ikke revurdere?",
+  "Dm_Gerudo_0025_0013": "{tag:3.0:010000}{tag:4.0:080048617070795f303000}Så du vil hjelpe?",
+  "Dm_Gerudo_0025_0019": "{tag:3.0:010000}{tag:4.0:09004c61756768535f303100}Flott! Da er vi enige!{tag:5.1}Jeg skal sørge for at\nde på festningen vet at du er her.{tag:0.4}Og her, ta denne.{tag:5.1}Uten den blir du nok tatt\nså snart du går ut av dette rommet.",
+  "Dm_Gerudo_0025_0014": "{tag:3.0:000000}{tag:4.0:0b004368617474696e675f303200}Like utenfor er det en port som fører til\nÅndetempelet.{tag:0.4}Med denne adgangstillatelsen vil {tag:5.0}portvakten\nslippe deg gjennom.{tag:5.1} Jeg stoler på deg,\nhylianer ...",
+  "0010": "Hva vil du?",
+  "0011": "Hva får jeg igjen for det?",
+  "0012": "Jeg skal gjøre det.",
+  "0013": "Ingen avtale.",
+  "0014": "OK, det er en avtale."
+}

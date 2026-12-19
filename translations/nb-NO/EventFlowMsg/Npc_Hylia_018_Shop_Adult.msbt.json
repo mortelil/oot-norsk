@@ -1,0 +1,14 @@
+{
+  "Talk_01": "{tag:3.0:0f0100}{tag:4.0:08004772656574696e6700}Velkommen til basaren i Kakariko!",
+  "FlavorTalk_00": "{tag:3.0:0f0000}Jeg tror ikke jeg har noe nytt å snakke om,\nmen jeg kan fortelle deg hva jeg allerede\nhar fortalt deg. Igjen!",
+  "FlavorTalk_01": "{tag:3.0:0f0100}{tag:4.0:030053616400}Etter at vi flyttet butikken hit, gikk det\nvirkelig nedover med Slottsbyen.{tag:5.1} Det er nok\nbest å holde seg unna der nå ...",
+  "FlavorTalk_02": "{tag:3.0:0f0000}Ting i Kakariko har blitt skremmende til\ntider, men vi klarer oss.",
+  "FlavorTalk_03": "{tag:3.0:0f0000}Du har lagt merke til de mørke skyene som\nomgir Dødsfjellet, ikke sant?{tag:5.1} Jeg liker dem\nikke.{tag:0.4}Goronene bor der oppe, du vet.{tag:5.1}\nForhåpentligvis gjør de det OK.",
+  "FlavorTalk_04": "{tag:3.0:0f0100}{tag:4.0:030053616400}Jeg ble alvorlig bekymret da alle de\nbrannene brøt ut ...{tag:0.4}Bare tanken på at butikken min kunne brenne\nned og at jeg måtte flytte igjen, fikk meg\ntil å svette.{tag:5.1} Og det var ikke på grunn av\nvarmen!",
+  "FlavorTalk_05": "{tag:3.0:0f0000}Jeg er glad ting har roet seg på\nDødsfjellet.{tag:5.1} Nå kan goronene fortsette å\nforsyne meg med sine gode bomber!",
+  "FlavorTalk_06": "{tag:3.0:0f0100}{tag:4.0:030053616400}Jeg hørte at spøkelset til landsbyens\n{tag:0.3:0000}gravvokter{tag:0.3:ffff} er blitt sett på gravplassen.{tag:0.4}{tag:3.0:030000}Ikke be meg ordne opp i det, greit?{tag:5.1} Disse\nmusklene er ikke skapt for å slåss med\nspøkelser.",
+  "FlavorTalk_07": "{tag:3.0:0f0100}{tag:4.0:04004561736500}Jeg har ikke hørt stort om gravvokterens\nspøkelse i det siste ...{tag:0.4}Jeg vet at noen var interessert i landsbyens\nbrønn, men det virker som sløsing med tid\nfor meg.",
+  "9011": "Jeg vil gjerne se meg rundt.",
+  "9012": "La oss slå av en prat.",
+  "9013": "Ha det!"
+}

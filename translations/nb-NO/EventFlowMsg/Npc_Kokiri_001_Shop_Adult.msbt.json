@@ -1,0 +1,12 @@
+{
+  "Talk_0001": "{tag:3.0:0f0100}{tag:4.0:08004772656574696e6700}Velkommen iiin! Vi har mye å velge fra!",
+  "Talk_0003": "{tag:3.0:0f0100}{tag:4.0:08004772656574696e6700}Uansett hva som skjer ute i verden,{tag:5.1} går\nhandelen som vanlig her.",
+  "FlavorTalk_01": "{tag:3.0:0f0000}Vi selger skjold, men ikke sverd.",
+  "FlavorTalk_02_1": "{tag:3.0:0f0000}{tag:201.13}Dekupinner og {tag:201.13}dekufrø er for barn.{tag:5.1} Jeg\nselger dem gjerne til deg,{tag:5.0} men voksne kan\nikke bruke dem.",
+  "FlavorTalk_99": "{tag:3.0:0f0100}{tag:4.0:05005468696e6b00}Du er en pratsom voksen, du! Håper du ikke\nhar noe imot at jeg begynner å gjenta meg\nselv.",
+  "ReChoiceTalk_01": "{tag:3.0:000000}Så hva blir det?",
+  "ReChoiceTalk_02": "{tag:3.0:000000}Her er ikke så mye for voksne ...{tag:5.1} Eh,\nbeklager.",
+  "9011": "Jeg vil gjerne se meg rundt.",
+  "9012": "La oss slå av en prat.",
+  "9013": "Ha det!"
+}

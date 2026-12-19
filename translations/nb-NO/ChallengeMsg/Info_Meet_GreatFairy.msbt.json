@@ -1,0 +1,15 @@
+{
+  "Name": "Til den store feen",
+  "GoToTopOfMountain": "Darunia sa til Link at hvis han ikke alt hadde\ngjort det, burde han «møte {tag:0.3:0000}den store feen{tag:0.3:ffff} på\nfjelltoppen. Skal du kjempe mot Ganondorf, er\njeg sikker på at hun kan hjelpe deg!»",
+  "GoToTopOfMountain_NextAction": "Dra til {tag:0.3:0000}toppen av Dødsfjellet{tag:0.3:ffff}.",
+  "GoToFountain": "Link unnvek steiner fra vulkanen, klatret opp\nbratte skrenter og nådde til slutt toppen av\nDødsfjellet. Vil han finne den store feen der?",
+  "GoToFountain_NextAction": "Finn {tag:0.3:0000}den store feen{tag:0.3:ffff} på toppen av Dødsfjellet.",
+  "GoToHyruleCastle": "Link fant den store feens kilde på toppen av\nDødsfjellet. Han kastet rupier i kilden som hun\nba om, og feen velsignet ham med Dins kraft.\nKanskje andre store feer kan gi ham mer kraft.",
+  "GoToHyruleCastle_NextAction": "Oppsøk den store feen på stedet nedenfor",
+  "GoToHyruleCastle_NextActionContent_00": "Ved {tag:0.3:0000}Hyrule slott",
+  "GoToHyruleCastle_NextActionContent_01": "{tag:0.3:0000}Zorakilden",
+  "GoToHyruleCastle_NextActionContent_02": "{tag:0.3:0000}Dødsfjellets krater",
+  "GoToHyruleCastle_NextActionContent_03": "Ved {tag:0.3:0000}den onde ørkenkolossen",
+  "GoToHyruleCastle_NextActionContent_04": "Ved {tag:0.3:0000}Ganondorfs slott",
+  "Complete": "Da Link kastet rupier i kildene, viste de store\nfeene seg. Som takk velsignet de ham med\nmystiske krefter.\n\nLink måtte reise vidt og bredt, men til slutt\nfikk han krefter fra alle de store feene. Dem\nfår han nok god bruk for på reisen videre."
+}

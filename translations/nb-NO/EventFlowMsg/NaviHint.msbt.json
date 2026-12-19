@@ -1,0 +1,12 @@
+{
+  "NaviHint_Dungeon_00": "{tag:3.0:0f0100}{tag:4.0:0c00417474656e74696f6e5f303000}Du ... {tag:5.1}Jeg kan faktisk en hel del om monstre.{tag:0.4}Det store Dekutreet lærte meg om mye rart,\nikke minst om skapningene i Hyrule.{tag:0.4}{tag:4.0:0f00456e746875736961737469635f303200}Så bare ta det med ro,{tag:5.1} jeg skal hjelpe deg!",
+  "NaviHint_Dungeon_01": "{tag:3.0:100100}{tag:4.0:080048617070795f303100}Ja, nettopp! Nå kan du det!{tag:0.4}{tag:3.0:0f0100}Husk at hver gang jeg flyr mot et monster,\nkan vi ta en liten prat som dette, greit?",
+  "NaviHint_Shield_Hylian_00": "{tag:3.0:100100}{tag:4.0:0d00496d70726573736564535f303000}For et digert skjold!{tag:0.4}Det blir nok litt vrient å holde det oppreist\nmens du går.{tag:0.4}{tag:4.0:0f00456e746875736961737469635f303300}Men det ser solid ut, så det kommer\nsikkert godt med!",
+  "NaviHint_Gerudo": "{tag:3.0:0f0100}{tag:4.0:09004e6f746963655f303000}Link!{tag:5.1} Hørte du en stemme akkurat nå?{tag:0.4}Jeg tipper at den tilhører en av lærlingene\nsom håndverkeren nevnte!{tag:5.1} Det høres ut som\nhan er rett under oss ...",
+  "NaviHint_Gerudo_00": "{tag:3.0:0f0100}{tag:4.0:0c0054616c6b506f73697469766500}Det må være en passasje i nærheten som vil\nføre oss til området under.{tag:5.1} Er det en dør vi\nikke har vært gjennom ennå?",
+  "NaviHint_Gerudo_01": "{tag:3.0:0f0100}{tag:4.0:0b00446973636f7665725f303000}Det høres ut som en lærling sitter innelåst\nher også! Kom igjen!{tag:5.1} Vi må finne en dør vi\nikke har gått gjennom ennå.",
+  "NaviHint_Gerudo_02": "{tag:3.0:0f0100}{tag:4.0:0c0054616c6b506f73697469766500}Var vi ikke i rommet rett under her på et\ntidspunkt?{tag:0.4}Det er fortsatt en lærling låst der nede. Vi\nmå redde ham!",
+  "NaviHint_WaterTemple_01": "{tag:3.0:0f0100}{tag:4.0:06004e6f7469636500}Det må være merket som har med {tag:0.3:0000}Hyrules\nkongefamilie {tag:0.3:ffff}å gjøre, det Ruto snakket om!",
+  "NaviHint_WaterTemple_02": "{tag:3.0:140100}{tag:4.0:0b00526573706f6e73655f303100}Hvis vi viser at vi har bånd til {tag:0.3:0000}Hyrules\nkongefamilie{tag:0.3:ffff}, skjer det kanskje noe ...",
+  "NaviHint_WaterTemple_03": "{tag:3.0:0f0100}{tag:4.0:0c0054616c6b506f73697469766500}Så dette endrer vannstanden! {tag:5.2}La oss bruke\ndem til å hjelpe oss gjennom her."
+}

@@ -1,0 +1,16 @@
+{
+  "Name": "Skogtempelets hemmeligheter",
+  "Step01": "Den gåtefulle Sheik fortalte om et sheikah-redskap\nsom trengs for å komme inn i Skogtempelet. Redskapet\nligger i Kakariko.",
+  "Step01_NextAction": "Finn {tag:0.3:0000}sheikahfolkets redskap{tag:0.3:ffff}.",
+  "Step03": "Link dro til Kakariko, som lenge har hatt bånd til\nsheikahene. På gravplassen utfordret spøkelset til\ngravvokteren Dampé Link til å løpe etter ham og lovet\nen «skikkelig flott skatt» hvis Link klarte å holde\nfølge.",
+  "Step03_NextAction": "{tag:0.3:0000}Hold følge{tag:0.3:ffff} med Dampé.",
+  "Step04": "Link jaget Dampés spøkelse og fikk tak i\nsheikah-redskapet krokskyteren. Neste mål,\nSkogtempelet, skal ligge dypt inne i skogen.",
+  "Step04_NextAction": "Finn {tag:0.3:0000}Skogtempelet{tag:0.3:ffff}.",
+  "Step05": "Skogtempelet sto dypt inne i Den hellige lunden. Link\nbrukte krokskyteren til å finne veien inn. Kan den\nsom venter på «tiden for oppvåkning», være nær?",
+  "Step05_NextAction": "Utforsk {tag:0.3:0000}Skogtempelet{tag:0.3:ffff}.",
+  "Step06": "Med krokskyteren fant Link veien inn i Skogtempelet.\nDer dukket fire spøkelser opp og flyktet med flammene\nfra fire fakler, slik at en merkelig innretning sank\nned i gulvet.",
+  "Step06_NextAction": "Utforsk {tag:0.3:0000}Skogtempelet{tag:0.3:ffff}.",
+  "Step06_2": "Link utforsket tempelet og beseiret de fire\nspøkelsene. Innretningen som hadde sunket ned i\ngulvet, virket igjen, og han kunne utforske videre.\nKan den som venter på «tiden for oppvåkning», være\nenda nærmere?",
+  "Step06_2_NextAction": "Utforsk {tag:0.3:0000}Skogtempelet{tag:0.3:ffff}.",
+  "Complete": "Sheik sa at Link ville finne noen som ventet på\n«tiden for oppvåkning» i Skogtempelet. Med\nkrokskyteren han fikk på gravplassen i Kakariko, gikk\nLink inn i Skogtempelet og beseiret Fantom-Ganon. Den\nsom ventet på oppvåkningen, var Saria, og hun ble\nSkogens vokter. Hun vil vente i De vises sal til det\nblir bruk for henne. «Jeg ... kan aldri vende tilbake\ntil verdenen jeg kjente», sa hun til Link. Men hun\nlovet alltid å være vennen hans og betrodde ham\nSkogens medaljong."
+}

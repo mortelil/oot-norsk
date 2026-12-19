@@ -1,0 +1,19 @@
+{
+  "Talk_62": "{tag:3.0:140100}{tag:4.0:0a0054616c6b546f4c696e6b00}Hei, Link.{tag:5.1} Har du ikke en viktig levering å\ngjøre?{tag:0.4}Jeg tror den vil {tag:0.3:0000}bli ødelagt{tag:0.3:ffff} hvis du\nbegynner med noe annet ...{tag:5.1} Er du sikker på\nat det går bra?",
+  "Talk_68": "{tag:3.0:140100}{tag:4.0:0a0054616c6b546f4c696e6b00}Vent litt!{tag:5.1} Har du ikke en viktig levering å\ngjøre?{tag:0.4}Jeg tror den vil {tag:0.3:0000}bli ødelagt {tag:0.3:ffff}mens du sover\n...{tag:5.1} Er du sikker på at det går bra?",
+  "0009": "Ja, det går fint.",
+  "0010": "Nei, glem det.",
+  "Talk_63": "{tag:3.0:140100}{tag:4.0:0a0054616c6b546f4c696e6b00}Hei, Link.{tag:5.1} Er du ferdig med kappløpet mot\nløperen?{tag:0.4}Du må nok {tag:0.3:0000}gi opp løpet {tag:0.3:ffff}hvis du begynner med\nnoe annet ...",
+  "Talk_69": "{tag:3.0:140100}{tag:4.0:0a0054616c6b546f4c696e6b00}Vent litt!{tag:5.1} Du er midt i et kappløp mot\nløperen!{tag:0.4}Du må nok {tag:0.3:0000}gi opp løpet{tag:0.3:ffff} hvis du legger deg\ntil å sove ...",
+  "0016": "Jeg gir opp løpet.",
+  "0017": "Nei, glem det.",
+  "Talk_64": "{tag:3.0:140100}{tag:4.0:0a0054616c6b546f4c696e6b00}Hei, Link.{tag:5.1} Du har noe som haster å levere\n... Er du sikker på at du vil {tag:0.3:0000}forflytte deg{tag:0.3:ffff}?",
+  "Talk_65": "{tag:3.0:140100}{tag:4.0:0a0054616c6b546f4c696e6b00}Vent litt!{tag:5.1} Du er midt i et kappløp mot\nløperen!{tag:0.4}Jeg er ganske sikker på at det er mot\nreglene å forflytte seg slik under løpet ...",
+  "Talk_67": "{tag:3.0:140100}{tag:4.0:0a0054616c6b546f4c696e6b00}Hei, Link.{tag:5.1} Du har noe som haster å levere,\nikke sant?{tag:0.4}Jeg tror det vil {tag:0.3:0000}bli ødelagt hvis du reiser\ngjennom tiden{tag:0.3:ffff}.{tag:5.1}Er du sikker på at du vil bli\nbarn igjen akkurat nå?",
+  "0011": "Jeg vil forflytte meg.",
+  "0012": "Nei, glem det.",
+  "0015": "Jeg vil være barn.",
+  "Talk_66": "{tag:3.0:140100}{tag:4.0:030053616400}Hei, Link ...{tag:5.1} Vi burde virkelig finne en\nmåte å ta med Epona på ...",
+  "0013": "Jeg vil forflytte meg.",
+  "0014": "Nei, glem det."
+}

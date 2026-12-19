@@ -1,0 +1,22 @@
+{
+  "Name": "Tre åndesteiner",
+  "Step01": "Link lovet å hjelpe Zelda med å finne åndesteinene.\nHan skvatt da han fikk se Impa, som passer på Zelda.\n«Hun kan virke litt skummel, men du trenger ikke\nvære redd», sa Zelda. «Du bør snakke med henne.»",
+  "Step01_NextAction": "Snakk med {tag:0.3:0000}Impa{tag:0.3:ffff}.",
+  "Step02": "Impa lærte Link {tag:201.0:0000ff01}Zeldas vuggesang. Den viser at han\nstår kongefamilien nær. Nå må han finne resten\nav åndesteinene.",
+  "Step02_NextAction": "Finn de {tag:0.3:0000}to{tag:0.3:ffff} siste {tag:0.3:0000}åndesteinene{tag:0.3:ffff}.",
+  "Step2_1": "Link fikk Goron-rubinen av Darunia. Den siste\nåndesteinen finnes et annet sted i Hyrule.",
+  "Step2_1_NextAction": "Finn {tag:0.3:0000}den siste åndesteinen{tag:0.3:ffff}.",
+  "Srep2_1_1": "Link fikk Goron-rubinen av Darunia. Det sies at\nzoraene som bor lenger oppe langs Zoraelva,\nhar den siste åndesteinen.",
+  "Srep2_1_1_NextAction": "Finn {tag:0.3:0000}den siste åndesteinen{tag:0.3:ffff}.",
+  "Step2_2": "Link fikk Zora-safiren av Ruto. Goronene på\nDødsfjellet har den siste åndesteinen.",
+  "Step2_2_NextAction": "Finn {tag:0.3:0000}den siste åndesteinen{tag:0.3:ffff}.",
+  "Step03": "Link måtte gjennom en grotte og til og med inn\ni magen på Jabu-Jabu, men nå har han alle tre\nåndesteinene. Zelda venter på Hyrule slott.",
+  "Step03_NextAction": "Dra til {tag:0.3:0000}Hyrule slott{tag:0.3:ffff}.",
+  "Step04": "Impa og Zelda kom i full galopp gjennom byporten.\nGanondorf hadde vist sitt sanne ansikt og var hakk\ni hæl på dem. Zelda kastet noe mot vollgraven,\nsom om hun ville overlate det til Link.",
+  "Step04_NextAction": "Finn {tag:0.3:0000}det Zelda kastet{tag:0.3:ffff}.",
+  "Step05": "Det Zelda kastet til Link på flukt fra Ganondorf,\nvar Tidens okarina. «Spill denne sangen ved alteret\ni Tidens tempel», sa hun og lærte ham {tag:201.0:0001ff01}Tidens sang.\n«Vær så snill, Link. Du må beskytte Triforce.»",
+  "Step05_NextAction": "Dra til {tag:0.3:0000}Tidens tempel{tag:0.3:ffff}.",
+  "Step06": "Da åndesteinene kom på plass i Tidens tempel,\nble forseglingen brutt og Tidens dør åpnet seg.\nPå den andre siden sto et enslig sverd i en sokkel,\nsom om det ventet på noen.",
+  "Step06_NextAction": "Undersøk {tag:0.3:0000}Tidens tempel{tag:0.3:ffff}.",
+  "Complete": "Med alle tre åndesteinene dro Link til Hyrule slott.\nVed porten red Zelda forbi på flukt fra Ganondorf.\nHun betrodde Link Tidens okarina og {tag:201.0:0001ff01}Tidens sang.\nLink dro videre til Tidens tempel.\n\nDa han satte åndesteinene på plass, åpnet Tidens\ndør seg. Innenfor sto det sagnomsuste Mestersverdet\ni en sokkel, som om det ventet på noen.\n\nDa Link trakk Mestersverdet, åpnet han en dør til\nDet hellige riket. Men det var nettopp det Ganondorf\nhadde ventet på. Han trengte seg inn i Det hellige\nriket og stjal Triforce."
+}

@@ -1,0 +1,13 @@
+{
+  "Talk_08": "{tag:3.0:110000}Du sprader rundt her som om du eier stedet ...{tag:0.4}Jeg vet ikke hvordan du vant kapteinens\ngunst, men {tag:0.3:0000}ørkengudinnen {tag:0.3:ffff}ser tvers gjennom\ndeg! Det gjør jeg også.{tag:0.4}Våger du å forstyrre freden her, havner du i\nen fengselscelle på null komma niks.",
+  "Talk_02": "{tag:3.0:110000}Ugh ... Bare den mektige Ganondorf ferdes\nfritt i disse salene.{tag:5.0} Tanken på en annen\nmann her gjør meg urolig.{tag:0.4}Hør nå på meg. {tag:5.1}Kapteinen vår godkjenner deg\nkanskje, men {tag:0.3:0000}ørkengudinnen {tag:0.3:ffff}ser tvers gjennom\ndeg!{tag:5.0} Det gjør jeg også.{tag:0.4}Våger du å forstyrre freden her, havner du i\nen fengselscelle på null komma niks.",
+  "0000": "Ørkengudinne?",
+  "0001": "Fikk den!",
+  "Talk_01": "{tag:3.0:110000}Hun er den aller viktigste gudinnen for oss\ngerudoer. {tag:5.1}Vår frue av den hellige sand har\nsitt tempel dypt inne i ørkenen.{tag:0.4}Og det skal du vite ...{tag:0.4}{tag:3.0:110100}{tag:4.0:0800416c6572745f303000}Vi vet godt hva utenforstående kaller\ntempelmonumentet!{tag:5.0} Dere kaller det en {tag:0.3:0000}ond\nkoloss{tag:0.3:ffff}!{tag:5.0} For en frekkhet!{tag:0.4}Hennes strålende, guddommelige åsyn rommer\nikke et fnugg av ondskap!{tag:0.4}{tag:3.0:110100}{tag:4.0:100050616e696353757270726973655f303100}Ugh! {tag:5.0}Så respektløst.{tag:0.4}Nå skjønner du kanskje hvorfor vi ikke er\nsærlig vennlige mot utenforstående.{tag:5.0} Dere som\nviser vår høyest ærede gudinne slik vanære!",
+  "Talk_03": "{tag:3.0:110000}Bare lat som du ikke vet. {tag:5.1}Jeg gjentar det så\nmange ganger som nødvendig til du forstår.",
+  "Mask_05": "{tag:0.3:0100}{tag:0.2:5000}{tag:3.0:000000}Det minner meg om noe. Det er en stund siden\njeg viste ørkengudinnen min respekt ...{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Men jeg har jo ikke hatt et øyeblikk for meg\nselv siden den mektige Ganondorf ble lederen\nvår.{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Han har riktignok vært borte en stund.\nKanskje jeg kan snike meg unna litt nå ...",
+  "Talk_26": "{tag:3.0:110100}{tag:4.0:0500416c65727400}«Skjønner»?! {tag:5.1}Hvordan våger du å ta så lett\npå det!",
+  "Mask_103": "{tag:3.0:110100}{tag:4.0:0500416c65727400}Hva er det du tror du driver med, hva?!{tag:0.4}Kanskje jeg skal kaste både deg og de dumme\ntingene dine ut herfra!",
+  "Mask_11": "{tag:0.3:0100}{tag:0.2:5000}Hmph. {tag:5.1}Løft sverdet ditt til meg. Jeg elsker\ndeg.",
+  "Mask_12": "{tag:3.0:110100}{tag:4.0:0500416c65727400}Hva er det MED deg?! {tag:5.1}Du ser kanskje dum ut,\nmen du trenger ikke å oppføre deg sånn også!{tag:0.4}Kanskje jeg bare skal kaste ut både deg OG\nde teite brillene dine."
+}

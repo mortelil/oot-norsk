@@ -1,0 +1,8 @@
+{
+  "Talk_00": "{tag:3.0:0f0100}Jeg skal gi deg et lite tips.{tag:0.4}Ved {tag:0.3:0000}inngangen{tag:0.3:ffff} til tempelet står det en\n{tag:0.3:0000}statue av tre steinblokker oppå hverandre{tag:0.3:ffff}.\nOg {tag:0.3:0000}bak den{tag:0.3:ffff} ...{tag:0.4}{tag:0.2:7d00}{tag:3.0:130100}{tag:4.0:0c0053757270726973654d5f303100} er det en {tag:0.3:0000}hemmelig dør{tag:0.3:ffff}!{tag:0.4}{tag:0.2:7d00}{tag:3.0:0f0100}{tag:0.2:6400}{tag:0.2:5000}Det er i alle fall det jeg har hørt\ni et gammelt sagn ...{tag:0.4}{tag:0.2:5000}{tag:3.0:140000}{tag:0.2:6400}Men selv ikke de berømte bombene våre\nkan sprenge den statuen.{tag:5.1} Nei, der må du\nnok bruke noe annet.{tag:0.4}{tag:0.2:7d00}{tag:3.0:0f0100}{tag:0.2:6400}{tag:0.2:5000}Det har jeg også fra et gammelt sagn.",
+  "Talk_01": "{tag:3.0:030000}{tag:4.0:0900536869766572696e6700}Jeg kom meg ikke engang ut herfra med det\nstørste, tyngste kroppsstøtet mitt.{tag:0.4}Kommer jeg meg ikke ut snart, blir jeg spist\n...",
+  "Talk_02": "{tag:3.0:030000}{tag:4.0:0900536869766572696e6700}Jeg må hjelpe vennene mine ...{tag:0.4}Men jeg vet ikke hvor de er.",
+  "Talk_03": "{tag:3.0:030000}{tag:4.0:0900536869766572696e6700}Hvordan skal jeg komme meg ut?{tag:0.4}Til jeg kommer på en plan, får jeg bare\nfortsette å rulle ... i tankene, i hvert fall.",
+  "Talk_04": "{tag:3.0:010000}{tag:4.0:080048617070795f303000}Oi! {tag:5.1}Takk, broder!",
+  "Talk_05": "{tag:3.0:0f0100}{tag:4.0:0c0053757270726973654d5f303000}Hvem ... {tag:5.1}Hvem er det?!"
+}

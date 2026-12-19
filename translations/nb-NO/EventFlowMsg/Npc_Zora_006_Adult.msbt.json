@@ -1,0 +1,18 @@
+{
+  "Near_00": "Ugh ... Finnene mine klør ...",
+  "Talk_00": "{tag:3.0:130000}Ah!{tag:5.0} Unnskyld!{tag:5.1} Jeg skulle komme tilbake til å\nsøke etter prinsesse Ruto når jeg hadde\nsluttet å nyse, men ...",
+  "Talk_01": "{tag:3.0:100000}Jeg har hørt ryktene!{tag:5.1} Det var du som kjempet\nmot monsteret som fikk temperaturen til å\nstupe.{tag:0.4}{tag:3.0:140100}Utrolig at en skapning som kunne volde en\nslik katastrofe, holdt til i tempelet.{tag:0.4}Jeg har tjent kongefamilien her i årevis, og\ni all den tiden{tag:5.0}la jeg aldri merke til det.",
+  "Talk_02": "{tag:3.0:140000}Utrolig at en skapning som kunne volde en\nslik katastrofe, holdt til i tempelet.{tag:0.4}{tag:3.0:0f0100}Vi ville fremdeles vært frosset fast i isen\nom du ikke hadde kommet, Link.{tag:0.4}Vanligvis ville hele riket holdt fest til\nære for deg,{tag:5.0} men når prinsessen fremdeles er\nborte ...{tag:0.4}{tag:3.0:120000}Hun er visst alltid borte når vi trenger\nhenne som mest.",
+  "Talk_03": "{tag:3.0:0f0000}Vi ville nok fremdeles vært frosset fast i\nisen om du ikke hadde kommet, Link.{tag:0.4}{tag:3.0:140100}Vanligvis ville hele riket holdt fest til\nære for deg,{tag:5.0} men når prinsessen fremdeles er\nborte ...",
+  "Talk_04": "{tag:3.0:140000}Vi ville holdt fest til ære for deg, men\n...{tag:5.0}prinsessen er fremdeles borte.{tag:5.1} Hvor kan hun\nvære?",
+  "Talk_05": "{tag:3.0:120000}*sukk* Hun er visst alltid borte når vi\ntrenger henne som mest.",
+  "Talk_18": "{tag:3.0:130000}Ah!{tag:5.0} Unnskyld!{tag:5.1} Jeg skulle komme tilbake til å\nsøke etter prinsesse Ruto når jeg hadde\nsluttet å nyse, men ...",
+  "Talk_19": "{tag:3.0:0f0000}{tag:4.0:0700507261795f303100}La meg takke deg.{tag:5.1} Jeg håper du trives under\nbesøket i riket vårt!",
+  "Talk_21": "{tag:3.0:0f0000}{tag:4.0:06004e6f7469636500}Å ...{tag:5.0} Min feil ...{tag:5.1} Jeg trodde du var en av\nde andre zoraene som kom for å se på meg.{tag:0.4}Vent ...{tag:5.1} Er du{tag:5.0} Link{tag:5.0} ved en tilfeldighet?",
+  "Talk_22": "{tag:3.0:0f0000}{tag:4.0:06004e6f7469636500}Å ...{tag:5.0} Det er bare deg, Link ...{tag:5.1} Jeg trodde\ndu var en av de andre zoraene som kom for å\nse på meg.",
+  "Talk_23": "{tag:0.2:7d00}{tag:3.0:0f0100}{tag:4.0:0900536e65657a655f303400}ACHoo!",
+  "Talk_24": "{tag:3.0:120000}Brr ...{tag:5.1} Så kald ...",
+  "Mask_05": "{tag:3.0:0f0100}{tag:0.3:0100}{tag:0.2:5000}Hoho ...{tag:5.0} Han snakker faktisk til MEG!{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Greit, greit.{tag:5.1} Ro deg ned ...{tag:5.0} Hold hodet kaldt.{tag:5.1}\nIkke vis hvor spent du er på å snakke med en\nslik helt!",
+  "Mask_20": "{tag:3.0:100000}Jeg visste det!{tag:5.1} Jeg kunne se uten å se\nansiktet ditt!",
+  "Mask_21": "{tag:3.0:100000}{tag:4.0:06004c617567685300}Ha! Jeg trenger ikke engang å se ansiktet\nditt! Jeg kan se det på lufta rundt deg."
+}

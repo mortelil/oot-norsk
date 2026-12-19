@@ -1,0 +1,23 @@
+{
+  "RestrictedDoor_Market_01": "{tag:3.0:000000}{tag:4.0:0e005175657374696f6e4e6f726d616c00}Hm? {tag:5.0}Nei, {tag:0.3:0000}Skattekisteboden {tag:0.3:ffff}er stengt nå!",
+  "RestrictedDoor_Market_10": "{tag:3.0:000000}{tag:4.0:070043616c6c46617200}Den berømte {tag:0.3:0000}Skattekisteboden {tag:0.3:ffff}i Slottsbyen\nhar ikke åpnet ennå!{tag:5.1} Kom tilbake senere!",
+  "RestrictedDoor_Market_02": "{tag:3.0:000000}{tag:4.0:050057616b657000}Beklager, {tag:0.3:0000}Eliksirbutikken{tag:0.3:ffff} er stengt for\ndagen.{tag:5.1} Kom tilbake i morgen!",
+  "RestrictedDoor_Market_12": "{tag:3.0:000000}{tag:4.0:070043616c6c46617200}Nå åpner {tag:0.3:0000}Eliksirbutikken{tag:0.3:ffff} snart.{tag:5.1} Bare vent\nlitt til.",
+  "RestrictedDoor_Market_03": "{tag:3.0:000000}{tag:4.0:0500536c65657000}Når sola har stått opp, åpner {tag:0.3:0000}Skytebanen {tag:0.3:ffff}for\ndagen.",
+  "RestrictedDoor_Market_14": "{tag:3.0:000000}{tag:4.0:050057616b657000}Nå åpner {tag:0.3:0000}Skytebanen {tag:0.3:ffff}snart.",
+  "RestrictedDoor_Market_04": "{tag:3.0:000000}{tag:4.0:05005468696e6b00}Den {tag:0.3:0000}glade maskebutikken{tag:0.3:ffff} er bare åpen på\ndagtid.{tag:5.1} Kom gjerne tilbake da.",
+  "RestrictedDoor_Market_05": "{tag:3.0:000000}{tag:4.0:0500536c65657000}Zzz ... {tag:5.1}{tag:0.3:0000}Basaren{tag:0.3:ffff} er stengt ...{tag:5.1} Zzz ... {tag:5.1}Vi ses\n...{tag:5.1} Zzz ... {tag:5.1}i morgen ...{tag:5.1} Zzz ...",
+  "RestrictedDoor_Market_17": "{tag:3.0:000000}{tag:4.0:070043616c6c46617200}Snart åpner {tag:0.3:0000}basaren{tag:0.3:ffff} igjen.{tag:5.1} Vent bare litt\ntil!",
+  "RestrictedDoor_Market_19": "{tag:3.0:000000}{tag:4.0:0500536c65657000}{tag:1.1:cdcccc3d}Zzz ... Zzz ...",
+  "RestrictedDoor_Market_20": "{tag:3.0:000000}{tag:4.0:0500536c65657000}{tag:1.1:cdcccc3d}Zzz ... *snork* ... Zzz ...",
+  "RestrictedDoor_Market_21": "{tag:3.0:000000}{tag:4.0:070043616c6c46617200}Beklager!{tag:5.0} {tag:0.3:0000}Bombemusbutikken{tag:0.3:ffff} har ikke åpnet\nennå!{tag:5.1} Snart! Bare ... {tag:5.0}ikke ennå!",
+  "RestrictedDoor_Market_22": "{tag:3.0:000000}{tag:4.0:050057616b657000}Beklager! {tag:0.3:0000}Bombemusbutikken{tag:0.3:ffff} er bare åpen om\nnatta!{tag:5.1} Kom tilbake da!",
+  "RestrictedDoor_Market_Navi_04": "{tag:3.0:0f0000}Det høres ut som de sover?{tag:5.1} Kanskje vi bør\nkomme tilbake senere.",
+  "RestrictedDoor_Market_Navi_05": "{tag:3.0:0f0000}Det høres ut som butikkinnehaveren sover.{tag:5.1}\nKanskje butikken åpner når det blir lyst?",
+  "RestrictedDoor_GerudoFortress_00": "{tag:3.0:110000}{tag:4.0:0500416c65727400}Hva trodde du skulle skje? At jeg ville åpne\ndøren og slippe deg ut?{tag:5.1} Ikke i dag!",
+  "RestrictedDoor_GerudoFortress_01": "{tag:3.0:110000}{tag:4.0:0500416c65727400}Hva gjør du der inne?!{tag:5.1} Vær stille!",
+  "RestrictedDoor_GerudoFortress_03": "{tag:3.0:110000}{tag:4.0:0500416c65727400}Vi skal ikke diskutere dette, og jeg åpner\nikke døren. Du blir der du er!",
+  "RestrictedDoor_GerudoFortress_02": "{tag:3.0:0f0000}{tag:4.0:0f0054616c6b506f7369746976655f303100}Å? Har du tenkt over det du har gjort, og\nvil bli sluppet ut? Ok, et øyeblikk ...{tag:0.4}{tag:3.0:110000}{tag:4.0:0500416c65727400}HA! Som om jeg noen gang ville sluppet deg\nut derfra! Du er dømt på livstid! Du slipper\naldri ut!",
+  "RestrictedDoor_Common_76": "{tag:3.0:000000}{tag:4.0:08004772656574696e6700}Hvis du leter etter sønnen min, er han ute\nog leker.{tag:0.4}Kanskje han gikk til gravplassen igjen?",
+  "RestrictedDoor_Common_77": "{tag:3.0:000000}{tag:4.0:050057616b657000}Sønnen min sover allerede.{tag:5.1} Du burde også gå\nhjem og legge deg."
+}

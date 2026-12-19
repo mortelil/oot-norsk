@@ -1,0 +1,23 @@
+{
+  "Talk_00": "{tag:3.0:100000}{tag:0.2:7d00}D-du REDDET meg!",
+  "Talk_01": "{tag:3.0:0f0100}{tag:4.0:0900536869766572696e6700}Jeg er dødsdømt, ikke sant? {tag:5.0}Låst inn i en\nbrennende, ugjennomtrengelig hule, helt\nmaktesløs ...{tag:0.4}Du skal ikke riste meg over en seng av\nsmeltet lava og spise meg, er du?{tag:5.1} ER DU?!{tag:0.4}{tag:3.0:040100}{tag:4.0:090053757270726973654c00}{tag:0.2:7d00}Vær så snill! Nei!{tag:5.0} Alt annet enn det!",
+  "Talk_02": "{tag:3.0:0f0100}{tag:4.0:0900536869766572696e6700}Ikke spis meg, goro!{tag:5.0} Jeg kan skaffe deg noe\nmye bedre!{tag:0.4}Som stek! {tag:5.0}Så mye du vil!",
+  "Talk_03": "{tag:3.0:0f0100}{tag:4.0:09004e6f746963655f303000}Hva ...{tag:5.1}skjedde nettopp?!",
+  "Talk_06": "{tag:3.0:0f0100}Hva med at jeg takker deg ved å gi deg et\nlite hint om dette Ildtempelet?{tag:0.4}Dette er et hellig sted, så det er sikret\nmot uønskede gjester.{tag:0.4}{tag:3.0:140000}Men ryktet sier at én ting kan åpne veien.\n{tag:5.1}{tag:0.3:0000}Tid{tag:0.3:ffff}!{tag:0.4}{tag:3.0:030000}Hva betyr det?{tag:5.0} Ikke spør meg. {tag:5.1}Det er\nvirkelig alt jeg vet.",
+  "Talk_10": "{tag:3.0:0f0000}Jeg kan ikke takke deg nok for at du reddet\nmeg!{tag:0.4}Da jeg satt innelåst, trodde jeg helt\nsikkert at jeg skulle stekes hel og serveres\npå en seng av småstein.{tag:0.4}Men i stedet ... er jeg hjemme! {tag:5.0}Og ustekt!{tag:5.0} Det\nmå vi feire, synes du ikke?",
+  "Talk_12": "{tag:3.0:140000}Hei, vet du når storebror Darunia kommer\ntilbake? {tag:5.0}Vær så snill, ikke si at han har\ngått seg vill i Ildtempelet ...",
+  "Talk_13": "{tag:3.0:100000}Når Darunia kommer tilbake, skal vi holde\ntidenes fest, goro!{tag:0.4}Og jeg tar meg av maten. Jeg skal skaffe\nmasse stek, fersk fra Dodongo-hulen!",
+  "Mask_01": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Kan du være et slags monster ...\nsendt av Ganondorf?!",
+  "Mask_02": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Kan du være et slags\nbeinmonster ... sendt av Ganondorf?!",
+  "Mask_03": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Kan du være et slags\ntremonster ... sendt av Ganondorf?!",
+  "Mask_04": "{tag:3.0:110000}Hvem er du?{tag:5.1} De ørene ser unaturlige ut.{tag:5.0} Det\ner veldig mistenkelig ...",
+  "Mask_05": "{tag:0.3:0100}{tag:0.2:5000}Denne dansen er så god at den trenger et\nnavn!{tag:5.1} La meg se, jeg vrir meg og snur meg ...{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Jeg vet! Den onde dragens vri!{tag:5.1} Nei, for\nkjedelig ...",
+  "Mask_06": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Prøver du å være en av oss,\nhva?{tag:5.0} Det er veldig mistenkelig ...",
+  "Mask_07": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Kan du være et slags\nfiskemonster ... sendt av Ganondorf?!",
+  "Mask_08": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Er du en av Ganondorfs onde\ntjenere?!",
+  "Mask_09": "{tag:3.0:040000}Å!{tag:5.0} Det er deg!{tag:5.0} Du satte meg fri fra\nIldtempelet!{tag:5.1} Oisann! Beklager at jeg\nreagerte slik.",
+  "Mask_10": "{tag:3.0:130100}{tag:4.0:06004e6f7469636500}Det er deg!{tag:5.0} Du satte meg fri i Ildtempelet!{tag:5.1}\nJeg kjente deg nesten ikke igjen ...",
+  "Mask_101": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Det er underlig. Ansiktet ditt\nser ikke ut til å passe til resten av deg.",
+  "Mask_102": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Det er underlig. Ansiktet ditt\nser ikke ut til å passe til resten av deg.",
+  "Mask_103": "{tag:3.0:110000}H-hvem er du?{tag:5.1} Det er ganske mistenkelig å gå\nmed en slik maske ..."
+}

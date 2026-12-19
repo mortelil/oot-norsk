@@ -1,0 +1,12 @@
+{
+  "Name": "Prinsessen på Hyrule slott",
+  "Step02": "Da Link forlot Kokiri-skogen for å dra til Hyrule\nslott, dukket en mystisk fugl ved navn Kaepora\nGaebora opp. Før ugla fløy videre, sa den at Link kom\ntil å «møte en viss prinsesse» på slottet.",
+  "Step02_NextAction": "Dra til {tag:0.3:0000}Hyrule slott{tag:0.3:ffff}.",
+  "Step02_01": "På den andre siden av sletta kom Link til Slottsbyen.\nHer vrimler det av hylianere. Bak den livlige byen\nruver et mektig slott.",
+  "Step02_01_NextAction": "Dra til {tag:0.3:0000}Hyrule slott{tag:0.3:ffff}.",
+  "Step03": "På vei til Hyrule slott møtte Link ei jente som heter\nMalon. Hun venter på faren sin, som har lagt seg til\nå sove et sted. Link lovet å prøve å vekke ham\nhvis han finner ham.",
+  "Step03_NextAction": "Vekk {tag:0.3:0000}faren til Malon{tag:0.3:ffff} på {tag:0.3:0000}Hyrule slott{tag:0.3:ffff}.",
+  "Step04": "Link snek seg forbi vaktene og gjennom slottshagen.\nDer fant han Talon i dyp søvn. Vekkehøna som klekket\nfra det merkelige egget, fikk ham bråvåken.",
+  "Step04_NextAction": "Ta deg {tag:0.3:0000}inn på Hyrule slott{tag:0.3:ffff}.",
+  "Complete": "Link fulgte Dekutreets siste råd og snek seg av gårde\ntil Hyrule slott for å finne «prinsessen som gudene\nhar valgt».\n\nHan kom seg forbi vaktene og møtte prinsesse Zelda.\nHun fortalte at Ganondorf er ute etter Triforce, som\noppfyller ønsket til den som rører ved det. Triforce\nhviler i Det hellige riket. Veien dit går gjennom Tidens\ntempel og krever Tidens okarina og de tre åndesteinene.\n\nFor å hindre Ganondorf i å få tak i Triforce må Link\nfinne de to siste åndesteinene."
+}

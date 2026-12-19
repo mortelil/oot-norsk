@@ -1,0 +1,6 @@
+{
+  "Name": "En sang fra kongefamilien",
+  "GetMelodySun": "Da Link spilte Zeldas vuggesang foran kongefamiliens\ngravstein, tordnet det voldsomt. Lynet knuste\ngravsteinen, og en trapp som førte dypt inn i graven,\nkom til syne.",
+  "GetMelodySun_NextAction": "Undersøk {tag:0.3:0000}hva som skjuler seg bak den knuste gravsteinen{tag:0.3:ffff}.",
+  "Complete": "Da Link spilte Zeldas vuggesang foran kongefamiliens\ngravstein, tordnet det voldsomt. Lynet knuste\ngravsteinen, og en trapp som førte dypt inn i graven,\nkom til syne. Nede forbi trappa var det hogd inn vers\ntilegnet kongefamilien og notene til {tag:201.0:0001ff01}Solens sang i et\nsteinmonument. Sangen bytter om på dag og natt."
+}

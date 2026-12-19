@@ -1,0 +1,14 @@
+{
+  "Name": "Ildens åndestein",
+  "KakarikoVillageNpc": "Link fikk et undertegnet brev som ga ham fri\npassasje, av Zelda. Han begynte å lete etter de\ngjenværende åndesteinene, først Ildens åndestein, og\nhørte Impa si «Først til Kakariko og så til\nDødsfjellet.»",
+  "KakarikoVillageNpc_NextAction": "Dra til {tag:0.3:0000}Dødsfjellet{tag:0.3:ffff}.",
+  "DeathMtTrailIn": "Link dro til Dødsfjellet på jakt etter den neste\nåndesteinen. Han viste {tag:201.13}Zeldas brev til portvakten i\nKakariko, som vokter veien til Dødsfjellet, og fikk\nslippe forbi.",
+  "DeathMtTrailIn_NextAction": "Utforsk {tag:0.3:0000}Dødsfjellet{tag:0.3:ffff}.",
+  "GoronCityDarniaroomNpcTalk01": "Link gikk opp Dødsfjellet og kom til Goronbyen på\njakt etter Ildens åndestein.",
+  "GoronCityDarniaroomNpcTalk01_NextAction": "Let etter {tag:0.3:0000}åndesteinen{tag:0.3:ffff}.",
+  "DarniaRoomKokiriTalk": "På jakt etter Ildens åndestein møtte Link Darunia,\ngoronenes leder. Darunia var dessverre i dårlig\nhumør. Han var overveldet av problemene i byen og\nville ikke engang høre på Link.",
+  "DarniaRoomKokiriTalk_NextAction": "Få {tag:0.3:0000}Darunia i bedre humør{tag:0.3:ffff}.",
+  "DodongoCavernOpne": "{tag:201.0:0000ff01}Sarias sang fikk Darunia i bedre humør. Han sa til\nLink «Saken er at du må beseire det ville beistet i\n{tag:0.3:0000}Dodongo-hulen{tag:0.3:ffff}. Hulen ligger like ved fjellstien. Vis\nmeg hva du duger til!»",
+  "DodongoCavernOpne_NextAction": "Utforsk {tag:0.3:0000}Dodongo-hulen{tag:0.3:ffff}.",
+  "Complete": "På jakt etter Ildens åndestein dro Link til\nGoronbyen. Darunia, lederen der, var i dårlig humør\npå grunn av problemene i byen og ville ikke engang\nhøre på Link. Heldigvis kom han i bedre humør da han\nhørte {tag:201.0:0000ff01}Sarias sang. Han sa at han ville gi Link Ildens\nåndestein, en goronsk skatt, hvis Link beseiret\nmonsteret som herjet i Dodongo-hulen. I hulen\nbeseiret Link kong Dodongo. Darunia ga ham Ildens\nåndestein som symbol på brorskapet."
+}

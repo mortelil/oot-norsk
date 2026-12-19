@@ -1,0 +1,8 @@
+id = "mortelil/oot-norsk"
+name = "Norsk bokmål"
+version = "0.5.2"
+
+[[gameLanguages]]
+id = "nb-NO"
+name = "Norsk bokmål"
+base = "en-US"

@@ -1,0 +1,19 @@
+{
+  "Name": "Lys og mørke",
+  "Step01": "Sheik viste seg å være prinsesse Zelda av Hyrule.\nHun ga Link de hellige lyspilene, men så bortførte\nGanondorf henne.",
+  "Step01_NextAction": "Redd {tag:0.3:0000}Zelda{tag:0.3:ffff}.",
+  "Step02": "Link sto som stivnet foran Ganondorfs slott. Da\nhørte han Raurus stemme. «Helten Link! Redd\nprinsesse Zelda, som holdes fanget der inne, og\nbeseir Ganondorf.» Med de vises kraft ble det til\nen bro over til slottet.",
+  "Step02_NextAction": "Gå inn i {tag:0.3:0000}Ganondorfs slott{tag:0.3:ffff}.",
+  "Step03": "Inne i slottet så Link at magiske sperrer vernet\nGanondorfs tårn. Rauru forklarte at ond kraft fra\nseks steder holdt sperrene oppe. «Rens hvert av\nstedene for ondskap, så faller sperrene.»",
+  "Step03_NextAction": "Fjern sperrene i Ganondorfs slott.\nSteder som fortsatt må renses for ondskap: {tag:0.3:0000}{tag:2.1:2700496e7369646547616e6f6e436173746c655f44756e67656f6e5f426172726965725f436f756e74ffff00}",
+  "Step04": "Med lyspilene renset Link alle seks stedene for\nondskap. Sperrene rundt Ganondorfs tårn forsvant,\nog Rauru talte igjen. «Prinsesse Zeldas skjebne,\nja, hele Hyrules skjebne, ligger i dine hender.»",
+  "Step04_NextAction": "Gå lenger inn i {tag:0.3:0000}Ganondorfs slott{tag:0.3:ffff}.",
+  "Step05": "Da sperrene rundt tårnet i midten falt, tok Link seg\nhelt til topps. Der ventet Ganondorf. Navi vek\ntilbake for mørket som strømmet ut av ham.\nKampen om Hyrules skjebne hadde begynt.",
+  "Step05_NextAction": "Beseir {tag:0.3:0000}Ganondorf{tag:0.3:ffff}.",
+  "Step06": "Link beseiret Ganondorf. Da prøvde Ganondorf å\nfå slottet til å rase sammen over Link og Zelda.",
+  "Step06_NextAction": "{tag:0.3:0000}Flykt{tag:0.3:ffff} fra Ganondorfs slott.",
+  "Step07": "Link og Zelda flyktet fra Ganondorfs slott.\nDe kom seg forbi monstrene og ut av tårnet mens\ndet raste sammen. Ganondorfs drøm om makt lå\ni ruiner sammen med slottet. Men så hørtes\nen illevarslende lyd ...",
+  "Step07_NextAction": "Finn ut {tag:0.3:0000}hvor lyden kommer fra{tag:0.3:ffff}.",
+  "Step08": "Ganondorf reiste seg fra ruinene. Kraften i Triforce\nkom ut av kontroll og forvandlet ham til demonbeistet\nGanon. Mestersverdet ble slått ut av hendene på Link,\nog en kamp på liv og død begynte.",
+  "Step08_NextAction": "Redd {tag:0.3:0000}Hyrule{tag:0.3:ffff}."
+}

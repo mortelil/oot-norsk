@@ -1,0 +1,22 @@
+{
+  "Name": "Vannets åndestein",
+  "Step01": "Link dro ut på jakt etter en ny åndestein da Impa\ndukket opp foran ham. «Vannets åndestein voktes av\nzoraene», sa hun og la til at de bor langt oppstrøms\nved kilden til den eneste elva på Hyrulesletta.",
+  "Step01_NextAction": "Gå {tag:0.3:0000}mot strømmen{tag:0.3:ffff} langs {tag:0.3:0000}elva på Hyrulesletta{tag:0.3:ffff}.",
+  "Step03": "Link fulgte Zoraelva oppstrøms på jakt etter neste\nåndestein. Han sto foran den enorme fossen nær enden\nav elva og spilte melodien som var gått i arv i\nkongefamilien. Dermed åpnet veien seg.",
+  "Step03_NextAction": "Finn {tag:0.3:0000}åndesteinen{tag:0.3:ffff}.",
+  "Step03_Impa": "Link fulgte Zoraelva oppstrøms på jakt etter neste\nåndestein. Han sto foran den enorme fossen nær enden\nav elva og spilte melodien som var gått i arv i\nkongefamilien. Dermed åpnet veien seg.",
+  "Step03_Impa_NextAction": "Finn {tag:0.3:0000}åndesteinen{tag:0.3:ffff}.",
+  "Step04": "Ifølge kong Zora er Vannets åndestein en skatt som\ntilhører datteren hans, Ruto. «Hun bærer den med seg\noveralt», sa han. Men Ruto er savnet.",
+  "Step04_NextAction": "Finn {tag:0.3:0000}Ruto{tag:0.3:ffff}.",
+  "Step06": "Links leting etter Ruto, som har Vannets åndestein,\nførte ham til Hyliasjøen. Der fant han en flaske med\net brev fra Ruto, som ba om å bli reddet.",
+  "Step06_NextAction": "Hvordan kan du redde {tag:0.3:0000}Ruto{tag:0.3:ffff}?",
+  "Step07": "I flasken Link fant i Hyliasjøen, lå et brev fra Ruto\nder hun ba om å bli reddet. Da han viste brevet til\nkong Zora, åpnet kongen veien til Zorakilden, lord\nJabu-Jabus domene.",
+  "Step07_NextAction": "Finn {tag:0.3:0000}Ruto{tag:0.3:ffff}.",
+  "Step09": "Etter å ha gitt en fisk i offergave befant Link seg\ninne i magen til lord Jabu-Jabu. Ruto må være et sted\nder inne.",
+  "Step09_NextAction": "Finn {tag:0.3:0000}Ruto{tag:0.3:ffff}.",
+  "Step11": "Link fant Ruto inne i magen til lord Jabu-Jabu, men\nhun nektet å dra hjem og sa «Du kan gå, lille gutt.\nJeg drar ikke før jeg har funnet det jeg kom for.»",
+  "Step11_NextAction": "Finn {tag:0.3:0000}det Ruto har mistet{tag:0.3:ffff}.",
+  "Step12": "Det Ruto hadde mistet, var Vannets åndestein. Men\ngleden over å finne den ble kortvarig, for så ble hun\nog Link skilt fra hverandre.",
+  "Step12_NextAction": "Finn {tag:0.3:0000}Ruto{tag:0.3:ffff}.",
+  "Complete": "Link dro til Zorariket på jakt etter en åndestein.\nHan fikk vite at zoraenes prinsesse, Ruto, hadde\nVannets åndestein, men hun var savnet. Link fant Ruto\ninne i magen til lord Jabu-Jabu, men hun måtte finne\nnoe hun hadde mistet der. Link bar prinsessen mens\nhan utforsket guddommens mage. Han og Ruto fant\nåndesteinen, men kom bort fra hverandre. Link\nbeseiret Barinade dypt inne i magen til lord\nJabu-Jabu og reddet Ruto. Med et lurt smil ga hun\nLink Vannets åndestein og sa at han burde «tenke på\nden som en forlovelsesring mer enn som en premie!»"
+}

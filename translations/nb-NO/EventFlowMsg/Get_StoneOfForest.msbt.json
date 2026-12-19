@@ -1,0 +1,16 @@
+{
+  "NaviTalk_01": "{tag:3.0:100100}{tag:4.0:080048617070795f303000}Et «{tag:0.3:0000}rulleangrep{tag:0.3:ffff}», altså?",
+  "NaviTalk_02": "{tag:3.0:0f0100}Vil du prøve det på dette treet?",
+  "NaviStop_01": "{tag:3.0:0f0100}{tag:4.0:0c00417474656e74696f6e5f303000}Du, Link ... {tag:5.1}Vi har vel ikke tid til å rote\nrundt i Villsskogen nå?{tag:0.4}Det {tag:0.3:0000}store Dekutreet{tag:0.3:ffff} venter på oss, {tag:5.0}så la oss\ndra og møte ham!",
+  "NaviStop_02": "{tag:3.0:0f0100}{tag:4.0:0c00417474656e74696f6e5f303000}Du, Link ... {tag:5.1}Vi har vel ikke tid til å rote\nrundt i Villsskogen nå?{tag:0.4}Vi må gjøre noe med uhyret som plager\ndet store Dekutreet!",
+  "NaviStop_03": "{tag:3.0:0f0100}{tag:4.0:0c00417474656e74696f6e5f303000}Du, Link ... {tag:5.1}Dette er Villsskogen ...{tag:0.4}Har du glemt hva det store Dekutreet sa?\n{tag:5.1}Han ba oss dra til Hyrule slott.",
+  "DungeonWarp_00": "{tag:3.0:0f0000}{tag:4.0:0700456173655f303000}Tror du Skogens åndestein er trygg nå? {tag:5.1}La oss\ngå ut til det store Dekutreet igjen!{tag:0.4}Jeg kjenner lukten av skogen ... {tag:5.1}Vi kan\nsikkert komme oss opp igjen herfra!",
+  "DungeonWarp_01": "{tag:3.0:0f0100}{tag:4.0:0f0054616c6b456e64506f73697469766500}Jeg tror lyset kan føre oss ut igjen.\n{tag:5.1}Klar til å dra?",
+  "9996": "Kom, så går vi!",
+  "9997": "Ikke ennå ...",
+  "9998": "Kom, så går vi!",
+  "9999": "Ikke ennå ...",
+  "DungeonWarp_03": "{tag:3.0:0f0000}Greit. {tag:5.1}Vi kommer tilbake hit når du er klar.",
+  "DungeonWarp_00_Second": "{tag:3.0:0f0100}{tag:4.0:0d00456e636f7572616765535f303000}Det ser ut til at vi kan komme oss ut herfra.\n{tag:5.1}Hva gjør vi?",
+  "DungeonWarp_01_Second": "{tag:3.0:0f0100}{tag:4.0:0800526573706f6e736500}Klar til å dra tilbake? Kom, så går vi ut!"
+}

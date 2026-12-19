@@ -1,0 +1,14 @@
+{
+  "Talk_00": "{tag:3.0:0f0000}{tag:4.0:0d0054616c6b546f4c696e6b5f303100}Denne {tag:0.3:0000}dagboka {tag:0.3:ffff}må tilhøre gravvokteren.{tag:5.1} Den\ner dekket av støv.",
+  "Talk_08": "{tag:3.0:0f0000}{tag:4.0:0d0054616c6b546f4c696e6b5f303000}Denne {tag:0.3:0000}dagboka{tag:0.3:ffff} er dekket av støv ... Kanskje\nden tilhører gravvokteren?",
+  "Talk_06": "{tag:3.0:0f0000}Gravvokterens {tag:0.3:0000}dagbok {tag:0.3:ffff}er så støvete ...",
+  "Talk_01": "{tag:1.2}Måned 〇, dag ×{tag:0.4}{tag:1.2}Det er en stund siden noen kunder kom for å\nbli med på {tag:0.3:0000}den spennende graveturen{tag:0.3:ffff}.{tag:0.4}{tag:1.2}Jeg lurer på om ungen i den {tag:0.3:0000}underlige grønne\ndrakten {tag:0.3:ffff}noen gang kommer tilbake ...{tag:0.4}{tag:1.2}Har du det ikke gøy som barn, angrer du når\ndu blir voksen.",
+  "Talk_02": "{tag:1.2}Måned 〇, dag △{tag:0.4}{tag:1.2}Ingen har vært innom, og jeg kjeder vettet\nav meg, så jeg bestemte meg for å grave {tag:0.3:0000}min\negen grav{tag:0.3:ffff}.{tag:0.4}{tag:1.2}Dette er vel ikke et dumt sted {tag:0.3:0000}å gjemme\nskatten {tag:0.3:ffff}jeg fant her om dagen.{tag:0.4}{tag:1.2}Så vidt jeg skjønner, har denne {tag:0.3:0000}skatten {tag:0.3:ffff}noe\nmed {tag:0.3:0000}sheikahene {tag:0.3:ffff}å gjøre.{tag:0.4}{tag:1.2}Når du bruker den, strekker den seg langt\nut. Holder du godt fast, farer du dit den\ntraff!{tag:0.4}{tag:1.2}Jeg vil gjerne vise den fram, men jeg er for\ngammel til sånt og synes det er flaut. Så\njeg holder det hemmelig. Kanskje jeg tar den\nmed meg i graven.",
+  "Talk_03": "{tag:1.2}Måned 〇, dag □{tag:0.4}{tag:1.2}{tag:0.2:7d00}{tag:0.3:0000}Grava til gamle Dampé{tag:0.3:ffff} er ferdig!{tag:0.4}{tag:1.2}Jeg har laget noe utrolig, om jeg får si det\nselv, men det er synd om ingen legger merke\ntil det.{tag:0.4}{tag:1.2}Jeg gjorde noe spesielt med gravsteinen min\n... (Det kan du bare se om {tag:0.3:0000}natta{tag:0.3:ffff} ... He he!){tag:0.4}{tag:1.2}Og jeg må huske å ta med meg {tag:0.3:0000}skatten som\nkrymper og strekker seg{tag:0.3:ffff} inn i grava.",
+  "Talk_04": "{tag:1.2}Måned 〇, dag ×{tag:0.4}{tag:1.2}Det er så lenge siden noen kunder kom for\nden {tag:0.3:0000}spennende graveturen{tag:0.3:ffff}.{tag:0.4}{tag:1.2}Kanskje jeg burde skrive noe på skiltet som\n... «Masse rupier! Spennende skatter også!»?{tag:0.4}{tag:1.2}Uansett, jeg kjeder meg ganske mye i dag.\nJeg får vel grave noen hull. Kanskje jeg\nfinner en skatt. Helt alene.",
+  "1001": "Slutten.",
+  "1002": "Les det.",
+  "1006": "Ikke les.",
+  "1008": "Gå til neste side.",
+  "1009": "Slutt å lese."
+}

@@ -1,0 +1,14 @@
+{
+  "Baloon_OneHit": "Mer! Mer, pip!",
+  "Baloon_TwoHits": "Vil du fortsette?",
+  "Baloon_Miss": "Du er ikke så flink ...",
+  "Baloon_HitDeku": "Det er ikke meg du skal treffe!",
+  "Baloon_FirstMistake": "Du er ikke så flink ...",
+  "Baloon_Cheat": "Det er juks ...",
+  "Baloon_BackSide": "Det er baksiden ...",
+  "Talk_01_01": "{tag:3.0:130000}Se på deg, da! Du er kjempeflink, pip!",
+  "Talk_01_03": "{tag:3.0:130000}Du traff! Du traff igjen!",
+  "Talk_01_02": "{tag:3.0:130000}{tag:0.2:7d00}Pip, 100 prosent treff!{tag:0.4}{tag:3.0:0f0100}Jeg er mektig imponert. Her er noe\nhelt spesielt, bare til deg.",
+  "Talk_01_04": "{tag:3.0:130000}{tag:0.2:7d00}Pip, 100 prosent treff!{tag:0.4}{tag:3.0:0f0100}Jeg har ikke noe spesielt, så jeg håper\ndette holder.",
+  "Talk_01_05": "{tag:3.0:140000}Hæ ...{tag:5.2} Du har ikke plass til flere {tag:0.3:0000}grønne\nrupier{tag:0.3:ffff}.{tag:0.4}{tag:3.0:0f0000}Du er jo rik! Da trenger du vel ikke\nkomme hit mer."
+}

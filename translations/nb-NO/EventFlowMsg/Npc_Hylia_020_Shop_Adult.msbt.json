@@ -1,0 +1,12 @@
+{
+  "Talk_01": "{tag:3.0:0f0000}Velkommen til eliksirbutikken.{tag:0.4}Leter du etter Bestemors gryte,{tag:5.1} ta til\nvenstre ved disken og fortsett derfra.",
+  "FlavorTalk_01": "{tag:3.0:0f0000}Selv etter å ha flyttet til Kakariko,\nforblir jeg like lysende som før.{tag:0.4}Jeg tar aldri betalt for en prat, så ikke\nbli en fremmed.",
+  "FlavorTalk_02_0": "{tag:3.0:0f0000}Hos bestemor kan du vanligvis kjøpe helt\nfantastiske eliksirer ...{tag:0.4}{tag:3.0:120000}Men ikke i det siste. Du får ikke kjøpt noe\nder nå. Jeg lurer på hva som skjedde.",
+  "FlavorTalk_02_1": "{tag:3.0:0f0000}Bestemor har begynt å selge de kjære\neliksirene sine igjen!{tag:0.4}{tag:3.0:010000}En liten fugl fortalte meg at du skaffet\ningredienser til henne. {tag:5.1}Godt gjort, unge\nmann!",
+  "FlavorTalk_03": "{tag:3.0:120000}Den brannen rystet meg virkelig. Den var\nfarlig nær ved å ødelegge mine strålende\neliksirer ...{tag:0.4}Heldigvis ble flammene slokket før noen\nskade skjedde, men jeg har frynsete nerver.",
+  "FlavorTalk_04": "{tag:3.0:0f0000}Når verden har roet seg litt, vil jeg\noppfordre deg til å dra ut og lete etter\nandre mystiske eliksirer.{tag:0.4}Jeg ser for meg at en utsøkt eliksir kan\nligge og vente på å bli oppdaget.",
+  "FlavorTalk_05": "{tag:3.0:0f0000}Skal vi fortsette?{tag:5.1} Å, selvsagt skal vi det.\nDa får du jo fortsette å nyte min\nstråleglans.",
+  "9011": "Jeg vil gjerne se meg rundt.",
+  "9012": "La oss slå av en prat.",
+  "9013": "Ha det!"
+}

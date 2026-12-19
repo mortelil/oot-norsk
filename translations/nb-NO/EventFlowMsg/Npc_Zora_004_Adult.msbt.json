@@ -1,0 +1,9 @@
+{
+  "Near_00": "Vel ...",
+  "Talk_00": "{tag:3.0:0f0000}{tag:4.0:05005468696e6b00}Det er litt uhøflig, ikke sant?{tag:0.4}Vi ber til lord Jabu-Jabu om å beskytte oss\nmot kulden. Vennligst la oss være.",
+  "Talk_01": "{tag:3.0:110000}Slutt!{tag:5.1} Vær så snill å ikke avbryte bønnen\nvår!",
+  "Talk_02": "{tag:3.0:110000}Hei!{tag:5.0} Du avbryter bønnen vår!{tag:5.1} Slutt å være så\nirriterende!",
+  "Mask_00": "{tag:3.0:120000}Ugh.{tag:5.0} Underlig vær. Underlig hylianer.{tag:5.1} Så mye\nhar vært underlig i det siste.",
+  "Mask_05": "{tag:0.2:5000}{tag:0.3:0100}Ugh.{tag:5.0} Underlig vær. Underlig hylianer.{tag:5.1} Så mye\nhar vært underlig i det siste.",
+  "GlassTruth": "{tag:3.0:120000}Ugh.{tag:5.0} Underlig vær. Underlig hylianer.{tag:5.1} Så mye\nhar vært underlig i det siste."
+}

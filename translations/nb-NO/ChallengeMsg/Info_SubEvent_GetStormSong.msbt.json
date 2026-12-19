@@ -1,0 +1,10 @@
+{
+  "Name": "Ødelagt vindmølle, tørr brønn",
+  "ReadyForGetStormSong": "«Det har gått sju år!» murret musikanten. «Alt har\nvært galt siden den frekke ungen med okarinaen spilte\nen dum sang som rotet til været.» Han la til «Får jeg\nså mye som et pust av en okarina, er det ute med\ndeg.»",
+  "ReadyForGetStormSong_NextAction": "Link bør vel absolutt IKKE vise {tag:0.3:0000}okarinaen{tag:0.3:ffff}\ntil musikanten ... eller?",
+  "step02": "Musikanten murret at «vindmølla gikk amok» og\n«brønnen gikk tørr» for sju år siden! Så lærte han\nLink {tag:201.0:0001ff01}Stormenes sang. Men Link vet at vindmølla og\nbrønnen skulle være i orden i fortidens Kakariko.",
+  "step02_NextAction": "Hva har skjedd med {tag:0.3:0000}vindmølla og brønnen{tag:0.3:ffff}?",
+  "step03": "Ifølge musikanten «gikk vindmølla i stykker» og\n«brønnen gikk tørr» da Link spilte {tag:201.0:0001ff01}Stormenes sang i\nvindmølla for sju år siden! Men ... gjorde de det?",
+  "step03_NextAction": "Undersøk {tag:0.3:0000}brønnen i Kakariko{tag:0.3:ffff}.",
+  "Complete": "Musikanten lærte Link {tag:201.0:0001ff01}Stormenes sang, og Link\nreiste gjennom tiden for å finne ut hva som hadde\ngjort mannen så sint. Da Link spilte {tag:201.0:0001ff01}Stormenes sang,\nble stormen han kalte fram, for sterk for vindmølla\nog fikk brønnen til å gå tørr. Det viste seg at «den\nfrekke ungen med okarinaen» ... var Link. Han lot\nmannen og den ødelagte vindmølla være og gikk til\nbunnen av brønnen. Bak en tunnel ventet et stort,\nmørkt rom. Link utforsket de uhyggelige krokene og\nfant sannhetens øyne."
+}

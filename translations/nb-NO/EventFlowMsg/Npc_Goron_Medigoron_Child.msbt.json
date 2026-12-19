@@ -1,0 +1,11 @@
+{
+  "Talk_00": "{tag:3.0:0f0000}Du har kommet langt, hva?{tag:5.0} Vel, beklager.{tag:5.1} Jeg\nhar ikke noe klart akkurat nå, goro.{tag:0.4}Jeg jobber med noe stort, men ...{tag:5.1}det tar nok\nen stund.",
+  "Talk_01": "{tag:3.0:0f0000}Jeg jobber på noe flott her, men ...{tag:5.1}Det vil ta\nen stund.",
+  "Talk_02": "{tag:3.0:0f0000}Jeg hørte noen urovekkende rumlinger\nutenfor, men jeg hørte også at dondongoene\ner borte nå, hva?{tag:0.4}Jeg var så oppslukt av arbeidet at jeg knapt\nmerket noe.{tag:0.4}Det jeg jobber med, blir fantastisk, men det\ntar en stund før det er klart.",
+  "Talk_03": "{tag:3.0:000100}{tag:4.0:05005468696e6b00}Kan du vente, {tag:5.0}eh ...{tag:5.0}.{tag:5.0}.{tag:5.1}et par år?",
+  "Talk_04": "{tag:3.0:0f0000}Denne tingen jeg jobber på kommer til å bli\nfantastisk, men du må gi meg litt tid, goro.",
+  "Talk_05": "{tag:3.0:000100}{tag:4.0:05005468696e6b00}Bare vent, hmm.{tag:5.0}.{tag:5.0}.{tag:5.1}noen få år.{tag:5.1} Det er greit?",
+  "Mask_101": "{tag:3.0:0f0100}Men det er ganske tungt—kanskje litt for\nstort for en jente på din størrelse.{tag:0.4}{tag:3.0:040000}...{tag:5.1}{tag:4.0:06004e6f7469636500}Hæ?{tag:5.0} Å, det er en maske!{tag:5.1} Vent—{tag:5.0}hvorfor\nforkledningen?{tag:5.1} Uansett blir det for stort\nfor deg.",
+  "Mask_102": "{tag:3.0:0f0100}Men det er ganske tungt—kanskje litt for\nstort for en unge på din størrelse.{tag:0.4}{tag:3.0:040000}...{tag:5.1}{tag:4.0:06004e6f7469636500}Hæ?{tag:5.0} Å, det er en maske!{tag:5.1} Vent—{tag:5.0}nå blir jeg\nforvirret.{tag:5.1} Uansett blir det for stort for\ndeg.",
+  "Mask_103": "{tag:3.0:0f0000}Men jeg vet ikke om jeg vil selge til noen\nsom har på seg noe sånt.{tag:5.1} Hmm ...{tag:5.0} Hva gjør jeg\nnå ..."
+}

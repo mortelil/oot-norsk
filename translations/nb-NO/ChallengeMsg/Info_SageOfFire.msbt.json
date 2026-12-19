@@ -1,0 +1,14 @@
+{
+  "Name": "Katastrofe i Goronbyen",
+  "StopDaruniaJr": "Link dro mot det truende Dødsfjellet og besøkte\nGoronbyen. Der møtte han en liten, men svært\nselvsikker ung goron.",
+  "StopDaruniaJr_NextAction": "Undersøk {tag:0.3:0000}Goronbyen{tag:0.3:ffff}.",
+  "MoveStatue": "Darunias sønn fortalte Link at Darunia hadde dratt\ntil Ildtempelet, der en ond drage ventet. Han røpet\nogså en hemmelig snarvei til Ildtempelet på Darunias\nrom.",
+  "MoveStatue_NextAction": "Dra til {tag:0.3:0000}Ildtempelet{tag:0.3:ffff}.",
+  "MeetDarunia": "Link kom til Dødsfjellets krater. Til tross for den\nbrennende heten som truet med å fortære ham, gikk han\ninn i Ildtempelet.",
+  "MeetDarunia_NextAction": "Utforsk {tag:0.3:0000}Ildtempelet{tag:0.3:ffff}.",
+  "GetBossKey": "Link kom til Ildtempelet og fant Darunia, men Darunia\ndro for å møte den onde dragen Volvagia. Han betrodde\nLink oppgaven med å redde de fangne goronene.",
+  "GetBossKey_NextAction": "Befri goronene i Ildtempelet.\n{tag:0.3:0000}Goroner{tag:0.3:ffff} som fortsatt er fanget: {tag:0.3:0000}{tag:2.1:13004e756d6265724f66436f75676874476f726f6effff00}",
+  "MeetBoss": "Link reddet alle de fangne goronene i Ildtempelet.\nGoronene ba Link hjelpe «storebror» Darunia.",
+  "MeetBoss_NextAction": "Utforsk {tag:0.3:0000}Ildtempelet{tag:0.3:ffff}.",
+  "Complete": "Da Link kom tilbake til Goronbyen etter sju år,\nvar alle borte unntatt Darunias sønn. Han fortalte\nat Darunia hadde dratt til Ildtempelet, der den\nonde dragen Volvagia ventet.\n\nLink befridde goronene som satt fanget i tempelet.\nHan nådde ikke igjen Darunia, men beseiret Volvagia.\nI De vises sal fant han Darunia, som hadde våknet\nsom Ildens vokter. Han ga Link Ildens medaljong\nog sa «Vi er brødre, Link! Brødre for alltid!\nGlem aldri det!»"
+}

@@ -1,0 +1,10 @@
+{
+  "Near_01": "Unnngh ...",
+  "Near_02": "Hnng ... Uff ...",
+  "Near_03": "Skynd deg ...",
+  "Near_04": "Til Tidens tempel ...",
+  "Talk_01": "{tag:3.0:120100}{tag:4.0:1a004479696e67536f6c646965725f54616c6b506f7369746976654400}Den grønne tunikaen ...{tag:5.2} Du er vel ...{tag:5.1}gutten fra\nskogen,{tag:5.0} ikke sant?{tag:0.4}Hør på meg,{tag:5.0} vær så snill ...{tag:5.1}Du må høre dette.{tag:0.4}{tag:3.0:120100}{tag:4.0:1a004479696e67536f6c646965725f54616c6b506f7369746976654400}Gerudoenes leder,{tag:5.0} Ganondorf ...{tag:5.1}forrådte\nkongen!{tag:0.4}Impa var forutseende nok til å flykte fra\nslottet med prinsesse Zelda,{tag:5.0} men ...{tag:0.4}Prinsessen hadde {tag:0.3:0000}noe{tag:0.3:ffff}{tag:5.0} hun stadig sa at hun\nmåtte gi til{tag:5.0} «gutten fra skogen».{tag:0.4}Så,{tag:5.0} fikk hun gitt deg det,{tag:5.0} {tag:5.1}skoggutt – den\n{tag:0.3:0000}tingen{tag:0.3:ffff} du skulle ha?{tag:0.4}{tag:3.0:120100}{tag:4.0:1a004479696e67536f6c646965725f54616c6b506f7369746976654400}Har du den ...{tag:5.1}må du{tag:5.0} ta den til {tag:0.3:0000}Tidens tempel{tag:0.3:ffff}\n...{tag:5.1}før det er{tag:5.0} for sent ...",
+  "Talk_03": "{tag:3.0:120100}{tag:4.0:1a004479696e67536f6c646965725f54616c6b506f7369746976654400}Prinsesse Zelda hadde {tag:0.3:0000}noe{tag:0.3:ffff}{tag:5.0} hun sa at gutten\nfra skogen{tag:5.0} måtte ha ...",
+  "Talk_04": "{tag:3.0:120100}{tag:4.0:1a004479696e67536f6c646965725f54616c6b506f7369746976654400}Skoggutt ...{tag:5.1} Fikk prinsesse Zelda gitt deg {tag:0.3:0000}hva\ndet nå var{tag:0.3:ffff} hun ville du skulle ha?",
+  "Talk_05": "{tag:3.0:120100}Klarte prinsessen{tag:5.0} å gi deg noe{tag:5.0} før hun\nflyktet ...{tag:5.1}ta det til {tag:0.3:0000}Tidens tempel{tag:0.3:ffff} ...{tag:0.4}Ikke tenk på{tag:5.0} meg ...{tag:5.1} Bare{tag:5.0} gå!"
+}

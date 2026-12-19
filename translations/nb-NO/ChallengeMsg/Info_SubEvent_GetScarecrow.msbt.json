@@ -1,0 +1,14 @@
+{
+  "Name": "Rør fugleskremselet med musikk!",
+  "MeetPierre": "Ved bredden av Hyliasjøen møtte Link Pierre, et\nfugleskremsel. Pierre lette etter en sang som rørte\nsjelen, så Link spilte på okarinaen. Pierre ble dypt\nbeveget og ba Link spille en sang for et annet\nfugleskremsel i nærheten.",
+  "MeetPierre_NextAction": "Spill for {tag:0.3:0000}et annet fugleskremsel{tag:0.3:ffff} enn Pierre.",
+  "MeetBonooru": "Ved bredden av Hyliasjøen møtte Link Bonooru, et\nfugleskremsel som sa at han aldri glemmer en sang når\nhan først har hørt den. «Sett i gang og spill en\nsjelfull sang for meg på den okarinaen din!» sa han.\nMen hvilken sang vil glede ham?",
+  "MeetBonooru_NextAction": "Spill en sang for {tag:0.3:0000}Bonooru{tag:0.3:ffff}.",
+  "IntoThePast": "Ved bredden av Hyliasjøen møtte Link Bonooru, et\nfugleskremsel som sa «Jeg tror jeg husker at du lærte\nmeg en sang da du var liten.» Han ville høre den\nigjen, men Link husket ikke sangen i det hele tatt.",
+  "IntoThePast_NextAction": "Hvilken {tag:0.3:0000}sang{tag:0.3:ffff} var det Link {tag:0.3:0000}spilte for{tag:0.3:ffff} {tag:0.3:0000}Bonooru som barn{tag:0.3:ffff}?",
+  "PlayScarecrowSong": "Ved bredden av Hyliasjøen møtte Link Bonooru, et\nfugleskremsel som sa at han aldri glemmer en sang han\nhar hørt. Link improviserte en melodi, og Bonooru sa\nat han allerede hadde lært den utenat.",
+  "PlayScarecrowSong_NextAction": "Stemmer det at {tag:0.3:0000}Bonooru{tag:0.3:ffff} aldri glemmer en melodi?",
+  "IntoTheFuture": "Ved bredden av Hyliasjøen lærte Link et fugleskremsel\nsom het Bonooru, en sang. Som voksen møtte Link\nBonooru igjen. Han påsto at han aldri glemmer en sang\nhan har hørt. Men det ser ut til at han glemte sangen\nLink lærte ham.",
+  "IntoTheFuture_NextAction": "Få {tag:0.3:0000}Bonooru{tag:0.3:ffff} til å huske sangen han lærte.",
+  "Complete": "Ved Hyliasjøen lærte Link et fugleskremsel som het\nBonooru, en sang. Sju år senere møtte Link Bonooru\nigjen og spilte den samme sangen. Da dukket\nfugleskremselet Pierre opp. «Som takk for at du\nspilte den sjelrystende melodien for meg, vil jeg\ngjerne hjelpe deg», sa Pierre og la til at Link burde\nspille sangen når han ser «halm danse i vinden». «Da\nvet jeg at jeg skal komme til deg», sa Pierre. «Så\nsnart de fengende tonene når ørene mine, kommer jeg\nløpende!»"
+}

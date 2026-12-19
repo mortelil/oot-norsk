@@ -1,0 +1,45 @@
+name: Oversettelsesfeil
+description: Meld fra om en feil. Unngå personopplysninger og spillfiler.
+body:
+- type: textarea
+  id: felt-0
+  attributes:
+    label: Hvor skjer det, og hvem snakker?
+  validations:
+    required: true
+- type: textarea
+  id: felt-1
+  attributes:
+    label: Nåværende norsk tekst
+  validations:
+    required: true
+- type: textarea
+  id: felt-2
+  attributes:
+    label: Forslag til ny norsk tekst
+  validations:
+    required: false
+- type: textarea
+  id: felt-3
+  attributes:
+    label: Begrunnelse og sammenheng
+  validations:
+    required: false
+- type: input
+  id: felt-4
+  attributes:
+    label: Fil og tekst-ID hvis kjent
+  validations:
+    required: false
+- type: input
+  id: felt-5
+  attributes:
+    label: Oversettelsesversjon
+  validations:
+    required: true
+- type: input
+  id: felt-6
+  attributes:
+    label: Longshot-versjon
+  validations:
+    required: true
