@@ -14,7 +14,7 @@ Eksemplene bruker Longshots eget kommandolinjeverktøy. Åpne terminalen i mappe
 
 ### Linux og SteamOS
 
-Testet med Linux-utgaven av Longshot 4.2.0 i en separat profil i et SteamOS-oppsett. På Steam Deck kan du bruke skrivebordsmodus og Konsole. Vis skjulte mapper med **Ctrl+H** i Dolphin. I oppsettet som ble undersøkt lå programmet under `~/.local/share/longshot/versions/<versjons-ID>/`. Velg mappen for versjonen profilen bruker. Åpne terminalen der. Hvis din profil heter noe annet enn default, eller nettleseren lagret filen et annet sted, endrer du variablene først.
+På Steam Deck kan du bruke skrivebordsmodus og Konsole. Vis skjulte mapper med **Ctrl+H** i Dolphin. I oppsettet som ble undersøkt lå programmet under `~/.local/share/longshot/versions/<versjons-ID>/`. Velg mappen for versjonen profilen bruker. Åpne terminalen der. Hvis din profil heter noe annet enn default, eller nettleseren lagret filen et annet sted, endrer du variablene først.
 
 ```bash
 profil="$HOME/.local/share/longshot/profiles/default"
@@ -25,7 +25,7 @@ pakke="$HOME/Downloads/OOT-Norsk-Longshot-v0.5.2.zip"
 
 ### Windows
 
-Eksemplet følger Longshots kommandosyntaks og er ikke testet på Windows. Åpne PowerShell i mappen med Longshot.exe. **D:\MinProfil** er et eksempel. Bruk den faktiske mappen med profile.json.
+Åpne PowerShell i mappen med Longshot.exe. **D:\MinProfil** er et eksempel. Bruk den faktiske mappen med profile.json.
 
 ```powershell
 $profil = 'D:\MinProfil'
@@ -38,19 +38,18 @@ $pakke = "$HOME\Downloads\OOT-Norsk-Longshot-v0.5.2.zip"
 
 Se etter **nb-NO** og **Norsk bokmål** fra **mortelil/oot-norsk** i listen. Start spillet og åpne menyen med Insert. Bruk et tastatur hvis du mangler tasten. Under **Gameplay** velger du **Game language → Norsk bokmål**. Start spillet på nytt. Kontroller en samtale i Kokiri-skogen og se etter æ, ø og å. Valget **Menu language** styrer et annet grensesnitt.
 
-## Oppdater, slå av eller fjern
+## Slå av eller fjern
 
-Lukk spillet. Bruk samme terminal og variabler som over. Endre pakkevariabelen til den nye filen ved oppdatering. Velg én kommando i tabellen. Erstatt delen fra og med `mod` i installasjonskommandoen med den viste teksten. Behold programnavn og profil.
+Lukk spillet. Bruk samme terminal og variabler som over. Velg én kommando i tabellen. Erstatt delen fra og med `mod` i installasjonskommandoen med den viste teksten. Behold programnavn og profil.
 
 | Handling | Kommando etter profilen |
 |---|---|
-| Oppdater samme mod | `mod add "$pakke" --replace mortelil/oot-norsk` |
 | Slå på | `mod enable mortelil/oot-norsk` |
 | Slå av | `mod disable mortelil/oot-norsk` |
 | Avinstaller | `mod remove mortelil/oot-norsk` |
 | Vis språk | `mod languages` |
 
-Bytt gjerne til et innebygd språk før du avinstallerer. Start på nytt etter endringer. Har du den tidligere lokale testpakken **local/norwegian**, slå den av med `mod disable local/norwegian` før du legger til denne som ny mod. Begge registrerer nb-NO.
+Bytt gjerne til et innebygd språk før du avinstallerer. Start på nytt etter endringer.
 
 ## Hvis noe går galt
 
