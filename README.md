@@ -8,7 +8,7 @@ Følg historien på bokmål med norske dialoger, skilt, kartnavn og råd fra Nav
 **Testet med** · Longshot nightly v4.2.0<br>
 **Du trenger** · En spillkopi og en profil i [Longshot](https://git.magicbean.dev/MagicBeanDev/Longshot).
 
-![The Legend of Zelda: Ocarina of Time – Nytt spill på tittelskjermen](skjermbilde.png)
+![The Legend of Zelda: Ocarina of Time – Kong Zora: «Uten deg ville jeg vært en kongelig istapp for alltid.»](skjermbilde.png)
 
 ## Slik kommer du i gang
 
