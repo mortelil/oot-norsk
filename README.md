@@ -7,6 +7,8 @@ Følg historien på bokmål med norske dialoger, skilt, kartnavn og råd fra Nav
 **Spillutgave** · Longshot<br>
 **Du trenger** · En spillkopi og en profil i [Longshot](https://git.magicbean.dev/MagicBeanDev/Longshot).
 
+![The Legend of Zelda: Ocarina of Time – Nytt spill på tittelskjermen](skjermbilde.png)
+
 ## Slik kommer du i gang
 
 1. Lukk spillet. Behold ZIP-fila pakket.

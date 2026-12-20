@@ -38,7 +38,7 @@ def build():
     if not re.fullmatch(r"\d+\.\d+\.\d+", version):
         raise ValueError("Ugyldig versjon")
     expected = json.loads((ROOT / "tools/struktur.json").read_text("utf-8"))
-    files = {"mod.toml": manifest, "LES-MEG.txt": (ROOT / "docs/LES-MEG.txt").read_bytes()}
+    files = {"mod.toml": manifest, "RIGHTS.md": (ROOT / "RIGHTS.md").read_bytes(), "LES-MEG.txt": (ROOT / "docs/LES-MEG.txt").read_bytes()}
     actual = {p.relative_to(SOURCE).as_posix() for p in SOURCE.rglob("*") if p.is_file()}
     if actual != set(expected):
         raise ValueError(f"Avvik i fillisten: {actual ^ set(expected)}")

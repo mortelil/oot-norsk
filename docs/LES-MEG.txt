@@ -1,6 +1,9 @@
-Norsk bokmål for Longshot
-Lukk spillet. Pakk ut ZIP-filen. Mappen oot-norsk skal inneholde
-mod.toml og languages. Legg til mappen med Longshots «mod add».
-Velg Norsk bokmål under Game language og start spillet på nytt.
-Eksempler for Windows og Linux, oppdatering og avinstallering:
+Ocarina of Time på norsk
+
+1. Lukk spillet og behold ZIP-fila pakket.
+2. Legg til ZIP-fila i Longshot-profilen med mod add.
+3. Åpne spillet og trykk Insert. Velg Gameplay → Game language → Norsk bokmål.
+4. Start spillet på nytt.
+
+Kommandoer for Windows, Linux og SteamOS
 https://github.com/mortelil/oot-norsk/blob/main/docs/INSTALLASJON.md
