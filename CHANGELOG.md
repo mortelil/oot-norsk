@@ -1,5 +1,12 @@
 # Endringslogg
 
+## 0.5.3
+
+- Rettet enkelte skrivefeil og formuleringer i samtalen med kong Zora etter at han tines, blant annet en løs «T» foran Ishulen og Vanntempelet.
+- Fjernet den unødvendige artikkelen foran sangnavn i «Du spilte …» og «Du lærte …». Rettelsen gjelder alle sanger som bruker disse meldingene.
+- Oppdatert installasjonsveiledningen: Pakk ut release-ZIP-filen og legg til mappen via **Mods → Add a folder** i Longshot-launcheren. Velg deretter **Ingame menu → Gameplay → Game language → Norsk bokmål** i spillet.
+- Modden er testet med **Longshot nightly v4.2.0**.
+
 ## 0.5.2
 
 Første offentlige pakke for Longshot. Språkvasken av den lokale versjonen omfattet 805 endringer i 228 filer. Blant annet ble navn i bytteoppdraget, tempelnavn og råd om dekupinner samordnet.

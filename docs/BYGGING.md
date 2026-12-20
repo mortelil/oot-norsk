@@ -5,7 +5,7 @@ Kilden ligger i [translations/nb-NO](../translations/nb-NO). Hver UTF-8-fil er e
 1. Last ned en kopi av kildekoden eller klon repoet. Åpne en terminal i mappen som inneholder mod.toml.
 2. Bruk Python 3.11 eller nyere. Kjør `python3 tools/bygg.py` på Linux eller `py -3 tools/bygg.py` på Windows.
 3. Skriptet kontrollerer fillisten, duplikater, tekst-ID-er, tegn og rekkefølgen på kontrollkodene. Ved feil retter du den aktuelle språkfilen. Ikke endre **tools/struktur.json** for å skjule et avvik. Den inneholder kontrollsummer av ID-er og kodefølger, uten dialog.
-4. Hent ZIP-filen og SHA-256-filen i **dist**. Sjekk med `sha256sum -c OOT-Norsk-Longshot-v0.5.2.zip.sha256` i dist på Linux. På Windows kan du sammenligne resultatet fra `Get-FileHash .\OOT-Norsk-Longshot-v0.5.2.zip` med teksten i sjekksumfilen.
+4. Hent ZIP-filen og SHA-256-filen i **dist**. Sjekk med `sha256sum -c OOT-Norsk-Longshot-v0.5.3.zip.sha256` i dist på Linux. På Windows kan du sammenligne resultatet fra `Get-FileHash .\OOT-Norsk-Longshot-v0.5.3.zip` med teksten i sjekksumfilen.
 5. Pakk ut ZIP-filen. Kjør Longshot-programmet med `mod check` og banen til mappen med mod.toml. En advarsel om manglende lisens gjelder Longshots eget pakkeregister. Se [rettigheter](../RIGHTS.md).
 6. Følg [installasjonsveiledningen](INSTALLASJON.md) med en testprofil. Kontroller begge svargrener, navn i menyer og skilt, spesialtegn, farger, linjeskift og sideskift. Automatisk kontroll kan ikke måle skriftbredden i spillet.
 
@@ -18,3 +18,7 @@ python3 tools/oppslag.py "$ARKIV" EventFlowMsg/Npc_Kokiri_013_Child.msbt.json 00
 ```
 
 Sett ARKIV til banen til ditt lokale arkiv. Oppslaget viser bare én tekst i terminalen med nummererte plassholdere for kodene. Ingen originaltekst lagres i repoet. Behold Longshots eksisterende koder i språkfilen.
+
+## Kontrollkoder i v0.5.3
+
+I `EventFlowMsg/Dm_SY_Ocarina.msbt.json` er artikkelkoden `{tag:201.1}` bevisst fjernet fra `Talk_00` og `Talk_01`. Norsk bruker sangnavnet direkte i «Du spilte …» og «Du lærte …». Sangvariabelen `{tag:2.17}` og fargekodene er beholdt. Strukturkontrollsummen for akkurat denne filen er oppdatert til den nye kodefølgen; øvrige kontrollsummer er uendret.

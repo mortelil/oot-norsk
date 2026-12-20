@@ -1,62 +1,28 @@
 # Installer norsk bokmål
 
-Start med en fungerende Longshot-profil og din egen kopi av spillet. Start spillet én gang og lukk det helt. Behold sikkerhetskopi av profilen før du endrer oppsettet. Bruk profilen du faktisk spiller med.
+Modden er testet med **Longshot nightly v4.2.0**. Du trenger en fungerende Longshot-profil og din egen kopi av spillet.
 
-## 1. Velg riktig fil
+## 1. Last ned og pakk ut
 
-Åpne [siste utgivelse](https://github.com/mortelil/oot-norsk/releases/latest). Under **Assets** velger du **OOT-Norsk-Longshot-v0.5.2.zip**. GitHubs «Source code» er for bidragsytere. Filen som slutter på .sha256 er en valgfri sjekksum.
+Åpne [siste utgivelse](https://github.com/mortelil/oot-norsk/releases/latest). Under **Assets** laster du ned **OOT-Norsk-Longshot-v0.5.3.zip** og pakker den ut. Velg release-ZIP-filen, ikke GitHubs «Source code». Filen som slutter på `.sha256`, er en valgfri sjekksum.
 
-Longshot kan lese ZIP-filen direkte. Du kan også høyreklikke filen og velge å pakke den ut. Da får du mappen **oot-norsk** med mod.toml, LES-MEG.txt og languages/nb-NO. Bruk i så fall banen til mappen som inneholder mod.toml i stedet for ZIP-filen i kommandoen. Modverktøyet legger filene under **mods** i valgt profil. Du trenger ikke kopiere noe inn i spillarkivet.
+Den utpakkede mappen **oot-norsk** inneholder **mod.toml**, **LES-MEG.txt**, **RIGHTS.md** og **languages/nb-NO**.
 
-## 2. Legg til pakken
+## 2. Legg til mappen i launcheren
 
-Eksemplene bruker Longshots eget kommandolinjeverktøy. Åpne terminalen i mappen med Longshot-programmet. Erstatt eksempelbanene med dine egne. En profilmappe kjennes igjen på filen **profile.json**. Pass på at du bruker Longshot-programmet og ikke bare startprogrammet.
+1. Åpne **Longshot-launcheren** og velg profilen du spiller med.
+2. Velg **Mods** og deretter **Add a folder**.
+3. Naviger til den utpakkede mappen **oot-norsk** og velg den. Velg mappen som inneholder **mod.toml**.
 
-### Linux og SteamOS
+## 3. Velg norsk i spillet
 
-På Steam Deck kan du bruke skrivebordsmodus og Konsole. Vis skjulte mapper med **Ctrl+H** i Dolphin. I oppsettet som ble undersøkt lå programmet under `~/.local/share/longshot/versions/<versjons-ID>/`. Velg mappen for versjonen profilen bruker. Åpne terminalen der. Hvis din profil heter noe annet enn default, eller nettleseren lagret filen et annet sted, endrer du variablene først.
-
-```bash
-profil="$HOME/.local/share/longshot/profiles/default"
-pakke="$HOME/Downloads/OOT-Norsk-Longshot-v0.5.2.zip"
-./Longshot.x86_64 --profile "$profil" mod add "$pakke"
-./Longshot.x86_64 --profile "$profil" mod languages
-```
-
-### Windows
-
-Åpne PowerShell i mappen med Longshot.exe. **D:\MinProfil** er et eksempel. Bruk den faktiske mappen med profile.json.
-
-```powershell
-$profil = 'D:\MinProfil'
-$pakke = "$HOME\Downloads\OOT-Norsk-Longshot-v0.5.2.zip"
-.\Longshot.exe --profile "$profil" mod add "$pakke"
-.\Longshot.exe --profile "$profil" mod languages
-```
-
-## 3. Velg språk og kontroller resultatet
-
-Se etter **nb-NO** og **Norsk bokmål** fra **mortelil/oot-norsk** i listen. Start spillet og åpne menyen med Insert. Bruk et tastatur hvis du mangler tasten. Under **Gameplay** velger du **Game language → Norsk bokmål**. Start spillet på nytt. Kontroller en samtale i Kokiri-skogen og se etter æ, ø og å. Valget **Menu language** styrer et annet grensesnitt.
-
-## Slå av eller fjern
-
-Lukk spillet. Bruk samme terminal og variabler som over. Velg én kommando i tabellen. Erstatt delen fra og med `mod` i installasjonskommandoen med den viste teksten. Behold programnavn og profil.
-
-| Handling | Kommando etter profilen |
-|---|---|
-| Slå på | `mod enable mortelil/oot-norsk` |
-| Slå av | `mod disable mortelil/oot-norsk` |
-| Avinstaller | `mod remove mortelil/oot-norsk` |
-| Vis språk | `mod languages` |
-
-Bytt gjerne til et innebygd språk før du avinstallerer. Start på nytt etter endringer.
+1. Start spillet og åpne **Ingame menu**.
+2. Velg **Gameplay**.
+3. Bla ned til **Game language** og velg **Norsk bokmål**.
 
 ## Hvis noe går galt
 
-- **Programmet finnes ikke.** Kontroller at terminalen er åpnet i riktig versjonsmappe. Bruk `mod --help` for å se hvilke kommandoer din utgave støtter.
-- **Norsk mangler.** Kontroller profilbanen, aktiver pakken og les språklisten igjen. Se etter andre mods som tilbyr nb-NO.
-- **Spillet er fortsatt på engelsk.** Kontroller Game language og start helt på nytt. Andre mods som endrer samme tekst kan ha forrang.
-- **Filen avvises.** Last ned utgivelsens ZIP på nytt. Ved utpakking skal mod.toml ligge rett i mappen du legger til.
-- **Én tekst er feil.** [Meld fra](https://github.com/mortelil/oot-norsk/issues/new/choose) med versjoner og sted.
-
-Se også [Longshots dokumentasjon om spillspråk](https://git.magicbean.dev/MagicBeanDev/Longshot/src/branch/main/docs/modding/i18n.md#game-languages).
+- **Norsk mangler.** Kontroller at modden er lagt til i riktig profil, og at du valgte mappen med **mod.toml**. Se også etter andre mods som tilbyr samme språk.
+- **Spillet er fortsatt på engelsk.** Kontroller at **Game language** er satt til **Norsk bokmål**, og prøv å starte spillet på nytt. **Menu language** styrer et annet grensesnitt.
+- **Mappen avvises.** Last ned release-ZIP-filen på nytt og pakk den ut før du velger **Add a folder**.
+- **Én tekst er feil.** [Meld fra](https://github.com/mortelil/oot-norsk/issues/new/choose) med modversjon, Longshot-versjon og hvor teksten vises.

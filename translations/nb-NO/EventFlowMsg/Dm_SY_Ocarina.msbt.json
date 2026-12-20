@@ -1,8 +1,8 @@
 {
   "0001": "Avbryt.",
   "0002": "Reis dit.",
-  "Talk_00": "Du spilte {tag:201.1}{tag:0.3:0000}{tag:2.17}{tag:0.3:ffff}!",
-  "Talk_01": "Du lærte {tag:201.1}{tag:0.3:0000}{tag:2.17}{tag:0.3:ffff}!",
+  "Talk_00": "Du spilte {tag:0.3:0000}{tag:2.17}{tag:0.3:ffff}!",
+  "Talk_01": "Du lærte {tag:0.3:0000}{tag:2.17}{tag:0.3:ffff}!",
   "Talk_02": "Reise til Den hellige lunden?",
   "Talk_03": "Reise til Dødsfjellets krater?",
   "Talk_04": "Reise til Hyliasjøen?",
