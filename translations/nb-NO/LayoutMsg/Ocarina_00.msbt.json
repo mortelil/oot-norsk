@@ -15,7 +15,7 @@
   "Caption_00": "Denne sangen fra kongefamilien\nrommer mystiske krefter.",
   "Caption_01": "Spill denne rolige melodien, så kommer\nEpona galopperende til deg.",
   "Caption_02": "Med denne muntre melodien kan du snakke\nmed Saria selv på lang avstand.",
-  "Caption_03": "Denne hemmelige melodien får dag\nog natt til å bytte plass.",
+  "Caption_03": "Denne hemmelige melodien gjør natt til dag\nog dag til natt.",
   "Caption_04": "Denne underfulle melodien setter\ntid og rom i bevegelse.",
   "Caption_05": "Med denne vesle visa kan du styre\nvind og vann.",
   "Caption_06": "Spill denne mystiske melodien for å\nreise til Den hellige lunden.",
@@ -25,7 +25,7 @@
   "Caption_10": "Denne gåtefulle sangen fører deg\ntil den andre enden av gravplassen.",
   "Caption_11": "Spill denne oppløftende melodien\nfor å reise til Tidens tempel.",
   "Caption_12": "Din egen melodi, som du spilte for\net fugleskremsel.",
-  "SelectMelody": "Se sangen",
+  "SelectMelody": "Vis melodien",
   "Close": "Avbryt",
   "OpenMelodyScoreBook": "Åpne sangboka",
   "PlayOcarina": "Spill en tone",
@@ -36,7 +36,7 @@
   "Waiting": "Lytter etter lyd ...",
   "Recording": "Mottar lyd ...",
   "PlayingMelody": "Spiller melodien ...",
-  "CantRecord": "Kan ikke ta imot lyd",
+  "CantRecord": "Kan ikke ta opp lyd",
   "InputtingKey": "Spiller med kontrolleren ...",
   "Pa_OcarinaMicInputPractice_00-T_Text_00": "Øvingsmodus"
 }

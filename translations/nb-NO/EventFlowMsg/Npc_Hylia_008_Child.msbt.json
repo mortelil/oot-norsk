@@ -1,13 +1,13 @@
 {
-  "Talk_01": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Og skjønnheten din ...{tag:5.1}er mer strålende ...{tag:5.1}enn\nnoen annens ...{tag:5.1}Diamanten min ...",
-  "Talk_02": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å ...{tag:5.1} Jeg fortaper meg ...{tag:5.1}i øynene dine ...{tag:5.1}som\nglitrer som ... {tag:5.1}Zoraelva ...",
-  "Talk_03": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Smilet ditt er ...{tag:5.1}mer dyrebart ...{tag:5.1}enn\nnoe annet ...{tag:5.1}i denne verden ...",
-  "Talk_04": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å ... {tag:5.1}Jeg lengter etter å se ...{tag:5.1}håret ditt bølge\n...{tag:5.1}i brisen ...{tag:5.1}over Hyrulesletta ...",
-  "Talk_05": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Selv Tidens tempel ...{tag:5.1}kan ikke måle\nseg ...{tag:5.1}med skjønnheten din ...",
-  "Talk_06": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Åh, kjære ...{tag:5.1} Selv om verden endte ...{tag:5.1}Jeg ville\nvært rett ved din side ...",
-  "Talk_07": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Glansen ...{tag:5.1}fra deg ...{tag:5.1}lyser opp\n...{tag:5.0}denne mørke byen ...",
-  "Talk_08": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Du er en stjerne ...{tag:5.1}som skinner\nsterkere ... {tag:5.1}enn noe annet ...{tag:5.1}på nattehimmelen ...",
-  "Talk_10": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Noe har skjedd ...{tag:5.1}på slottet ...{tag:5.1}men er du trygg\n...{tag:5.1}bryr jeg meg ikke ...",
-  "Talk_11": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Og jeg lar ikke ...{tag:5.1}byens støy ...{tag:5.1}distrahere meg\n...{tag:5.1}fra din stemme.",
-  "Mask_05": "{tag:3.0:000000}{tag:0.2:5000}{tag:0.3:0100}Vent ...{tag:5.1} Hva var dette navnet igjen?"
+  "Talk_01": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Og din skjønnhet ...{tag:5.1} stråler klarere\n...{tag:5.1} enn noen annens ...{tag:5.1} min diamant ...",
+  "Talk_02": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å ...{tag:5.1} Jeg fortaper meg ...{tag:5.1} i øynene\ndine ...{tag:5.1} de glitrer som ...{tag:5.1} Zoraelva ...",
+  "Talk_03": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Smilet ditt er ...{tag:5.1} mer dyrebart\n...{tag:5.1} enn noe annet ...{tag:5.1} i denne verden ...",
+  "Talk_04": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å ...{tag:5.1} Jeg lengter etter å se ...{tag:5.1} håret ditt\nbølge ...{tag:5.1} i brisen ...{tag:5.1} over Hyrulesletta ...",
+  "Talk_05": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Selv Tidens tempel ...{tag:5.1} kan\nikke måle seg ...{tag:5.1} med din skjønnhet ...",
+  "Talk_06": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Om så verden gikk under\n...{tag:5.1} ville jeg stå ved din side ...",
+  "Talk_07": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Stråleglansen ...{tag:5.1} fra deg\n...{tag:5.1} lyser opp ...{tag:5.0} denne mørke byen ...",
+  "Talk_08": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Å, kjære ...{tag:5.1} Du er en stjerne ...{tag:5.1}\nsom skinner klarere ...{tag:5.1} enn alt\nannet ...{tag:5.1} på nattehimmelen ...",
+  "Talk_10": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Det har hendt noe ...{tag:5.1} på slottet ...{tag:5.1}\nmen så lenge du er trygg\n...{tag:5.1} betyr det ingenting ...",
+  "Talk_11": "{tag:3.0:010000}{tag:4.0:11004c6f76696e674d616e5f4c617567684c4d00}Og jeg lar ikke ...{tag:5.1} larmen fra\nbyen ...{tag:5.1} overdøve ...{tag:5.1} din stemme.",
+  "Mask_05": "{tag:3.0:000000}{tag:0.2:5000}{tag:0.3:0100}Vent litt ...{tag:5.1} Hva var det nå du het igjen?"
 }

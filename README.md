@@ -1,11 +1,11 @@
 # The Legend of Zelda: Ocarina of Time på norsk
 
-**[Last ned norsk bokmål (ZIP)](https://github.com/mortelil/oot-norsk/releases/download/v0.5.3/OOT-Norsk-Longshot-v0.5.3.zip)** · [Installasjonsveiledning](docs/INSTALLASJON.md) · [Alle spill](https://github.com/mortelil/spill-pa-norsk)
+**[Last ned norsk bokmål (ZIP)](https://github.com/mortelil/oot-norsk/releases/download/v0.6.0/OOT-Norsk-Longshot-v0.6.0.zip)** · [Installasjonsveiledning](docs/INSTALLASJON.md) · [Alle spill](https://github.com/mortelil/spill-pa-norsk)
 
 Følg historien på bokmål med norske dialoger, skilt, kartnavn og råd fra Navi.
 
 **Spillutgave** · Longshot<br>
-**Testet med** · Longshot nightly v4.2.0<br>
+**Installert lokalt med** · Longshot nightly-1955-b14892ed<br>
 **Du trenger** · En spillkopi og en profil i [Longshot](https://git.magicbean.dev/MagicBeanDev/Longshot).
 
 ![The Legend of Zelda: Ocarina of Time – Kong Zora: «Uten deg ville jeg vært en kongelig istapp for alltid.»](skjermbilde.png)

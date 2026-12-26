@@ -1,8 +1,8 @@
 {
   "Talk_00": "{tag:0.2:5000}{tag:4.0:0900536e65657a655f303400}Jeg får ikke sluttet å nyse. Jeg kjenner\nikke fingrene mine.{tag:0.4}{tag:0.2:5000}Jeg må vel til fiskedammen ved Hyliasjøen om\njeg skal fange noe.",
-  "Talk_08": "{tag:0.2:5000}{tag:4.0:0900536e65657a655f303400}Ugh. Jeg får bare ikke sluttet å nyse.\nFingrene er numne. Jeg klarer ikke engang å\nholde en flaske! Ugh.{tag:0.4}{tag:0.2:5000}Skal jeg fange fisk, må jeg traske bort til\nfiskedammen.{tag:0.4}{tag:0.2:5000}Hm ... Hvordan kommer jeg meg til Hyliasjøen\nnå, da?{tag:0.4}{tag:0.2:5000}Jeg går ikke i nærheten av vannveien så\nlenge det er så kaldt!",
+  "Talk_08": "{tag:0.2:5000}{tag:4.0:0900536e65657a655f303400}Uff. Jeg får bare ikke sluttet å nyse.\nFingrene er numne. Jeg klarer ikke\nengang å holde en flaske! Uff.{tag:0.4}{tag:0.2:5000}Skal jeg fange fisk, må jeg\ntraske bort til fiskedammen.{tag:0.4}{tag:0.2:5000}Hm ... Hvordan kommer jeg\nmeg til Hyliasjøen nå, da?{tag:0.4}{tag:0.2:5000}Jeg går ikke i nærheten av\nvannveien så lenge det er så kaldt!",
   "Talk_09": "Ah ... Ah ...",
-  "Talk_11": "{tag:3.0:120000}Bare ... Ikke. Vær så snill?{tag:5.1} Dette er ikke\ntiden for slikt tull.",
+  "Talk_11": "{tag:3.0:120000}Bare ... la være. Vær så snill.{tag:5.1}\nJeg orker ikke slikt tull nå.",
   "Talk_12": "{tag:3.0:0f0000}Jeg bare ... Jeg orker ikke dette nå.",
   "Mask_05": "{tag:0.3:0100}{tag:0.2:5000}Dessuten er jeg ingen stor tilhenger av\neieren av fiskedammen.{tag:0.4}{tag:0.2:5000}{tag:0.3:0100}Han prøver alltid å være morsom, men han er\nmest bare en dust.",
   "TerrorGeneric_00": "{tag:4.0:0800436f6e667573656400}Uæ!",
@@ -13,8 +13,8 @@
   "TerrorSword_02": "{tag:4.0:0800436f6e667573656400}Stopp!",
   "TerrorArrow_00": "{tag:4.0:0800436f6e667573656400}Slutt å plage meg.",
   "TerrorArrow_01": "{tag:4.0:0800436f6e667573656400}Hei. Nå har jeg sluttet å nyse!",
-  "TerrorArrow_02": "{tag:4.0:0800436f6e667573656400}Ugh. Hvorfor? Bare ...hvorfor?",
-  "TerrorFire_00": "{tag:4.0:0800436f6e667573656400}Varm, varm.",
+  "TerrorArrow_02": "{tag:4.0:0800436f6e667573656400}Uff. Hvorfor? Bare ... hvorfor?",
+  "TerrorFire_00": "{tag:4.0:0800436f6e667573656400}Varmt, varmt!",
   "TerrorFire_01": "{tag:4.0:0800436f6e667573656400}Rolig!",
   "TerrorFire_02": "{tag:4.0:0800436f6e667573656400}Gå bort. Jeg er syk!",
   "TerrorIce_00": "{tag:4.0:0800436f6e667573656400}Du er slem!",
@@ -22,5 +22,6 @@
   "TerrorIce_02": "{tag:4.0:0800436f6e667573656400}Jeg er syk, vet du!",
   "TerrorFlash_00": "{tag:4.0:0800436f6e667573656400}Hei nå!",
   "TerrorFlash_01": "{tag:4.0:0800436f6e667573656400}Hva?",
-  "TerrorFlash_02": "{tag:4.0:0800436f6e667573656400}Uæ!"
+  "TerrorFlash_02": "{tag:4.0:0800436f6e667573656400}Uæ!",
+  "Talk_10": "{tag:0.2:7d00}{tag:4.0:0900536e65657a655f303500}TSJO!"
 }

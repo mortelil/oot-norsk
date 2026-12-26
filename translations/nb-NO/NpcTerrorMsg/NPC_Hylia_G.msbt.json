@@ -1,7 +1,7 @@
 {
   "TerrorGeneric_00": "{tag:4.0:090053757270726973655300}Jaah!",
   "TerrorGeneric_01": "{tag:4.0:090053757270726973655300}Hjelp!",
-  "TerrorSword_00": "{tag:4.0:090053757270726973654d00}Eep ...",
+  "TerrorSword_00": "{tag:4.0:090053757270726973654d00}Hjelp ...",
   "TerrorSword_01": "{tag:4.0:090053757270726973655300}Hjelp!",
   "TerrorSword_02": "{tag:4.0:090053757270726973655300}Jaah!",
   "TerrorArrow_00": "{tag:4.0:090053757270726973655300}Slutt!",
@@ -42,7 +42,7 @@
   "OcarinaMelodyLightPrelude_00": "For en flott sang!",
   "OcarinaMelodyLightPrelude_01": "Hva mer? Hva mer?",
   "OcarinaMelodyLightPrelude_02": "Så fint det låter!",
-  "OcarinaMelodyScarecrowSong_00": "Hi hi! Det er rart!",
+  "OcarinaMelodyScarecrowSong_00": "Hi hi! Så rart!",
   "OcarinaMelodyScarecrowSong_01": "Har aldri hørt den ...",
   "OcarinaMelodyScarecrowSong_02": "For en merkelig sang!"
 }

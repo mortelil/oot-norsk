@@ -1,6 +1,6 @@
-Ocarina of Time på norsk – v0.5.3
+Ocarina of Time på norsk – v0.6.0
 
-Modden er testet med Longshot nightly v4.2.0.
+Modden er installert lokalt med Longshot nightly-1955-b14892ed.
 
 1. Last ned release-ZIP-filen fra GitHub og pakk den ut.
 2. Åpne Longshot-launcheren og velg Mods → Add a folder.

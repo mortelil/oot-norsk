@@ -1,10 +1,10 @@
 # Installer norsk bokmål
 
-Modden er testet med **Longshot nightly v4.2.0**. Du trenger en fungerende Longshot-profil og din egen kopi av spillet.
+Modden er installert lokalt med **Longshot nightly-1955-b14892ed**. Du trenger en fungerende Longshot-profil og din egen kopi av spillet.
 
 ## 1. Last ned og pakk ut
 
-Åpne [siste utgivelse](https://github.com/mortelil/oot-norsk/releases/latest). Under **Assets** laster du ned **OOT-Norsk-Longshot-v0.5.3.zip** og pakker den ut. Velg release-ZIP-filen, ikke GitHubs «Source code». Filen som slutter på `.sha256`, er en valgfri sjekksum.
+Åpne [siste utgivelse](https://github.com/mortelil/oot-norsk/releases/latest). Under **Assets** laster du ned **OOT-Norsk-Longshot-v0.6.0.zip** og pakker den ut. Velg release-ZIP-filen, ikke GitHubs «Source code». Filen som slutter på `.sha256`, er en valgfri sjekksum.
 
 Den utpakkede mappen **oot-norsk** inneholder **mod.toml**, **LES-MEG.txt**, **RIGHTS.md** og **languages/nb-NO**.
 

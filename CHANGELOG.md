@@ -1,5 +1,16 @@
 # Endringslogg
 
+## 0.6.0
+
+Vi har gått gjennom hele den norske teksten og endret 5 796 oppføringer siden 0.5.3.
+
+- Samtaler flyter bedre mellom spørsmål, svar og reaksjoner. Figurene har fått tydeligere særpreg.
+- Navn på steder, utstyr og personer er samordnet på tvers av dialog, menyer og oppdrag.
+- Råd fra Navi, gåter og regler for minispill er tydeligere. I hinderløypa forklarer Malon nå at du får tidstillegg for gjerder du ikke klarer.
+- 30 korte replikker og utrop som tidligere brukte originalteksten, har fått norsk tekst.
+
+Enkelte ord som spillet setter inn etter tall, kan fortsatt vises på engelsk.
+
 ## 0.5.3
 
 - Rettet enkelte skrivefeil og formuleringer i samtalen med kong Zora etter at han tines, blant annet en løs «T» foran Ishulen og Vanntempelet.

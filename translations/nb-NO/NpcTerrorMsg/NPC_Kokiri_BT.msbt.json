@@ -3,7 +3,7 @@
   "TerrorSword_00": "{tag:4.0:090053757270726973654d00}Hæ?",
   "TerrorSword_01": "{tag:4.0:090053757270726973654d00}Hei!",
   "TerrorSword_02": "{tag:4.0:090053757270726973654d00}Uæ!",
-  "TerrorArrow_00": "{tag:4.0:090053757270726973655300}Ingen måte ...",
+  "TerrorArrow_00": "{tag:4.0:090053757270726973655300}Det går ikke an ...",
   "TerrorArrow_01": "{tag:4.0:090053757270726973654d00}Stopp!",
   "TerrorArrow_02": "{tag:4.0:090053757270726973654d00}Hæ?!",
   "TerrorFire_00": "{tag:4.0:090053757270726973654d00}Varmt!",
@@ -14,7 +14,7 @@
   "TerrorIce_02": "{tag:4.0:090053757270726973654c00}Kaldt!",
   "TerrorFlash_00": "{tag:4.0:090053757270726973654d00}Uæ!",
   "TerrorFlash_01": "{tag:4.0:090053757270726973654d00}Hei!",
-  "TerrorFlash_02": "{tag:4.0:090053757270726973654d00}Lyst!",
+  "TerrorFlash_02": "{tag:4.0:090053757270726973654d00}Så lyst!",
   "OcarinaMelodyZeldaLullaby_00": "Fin sang.",
   "OcarinaMelodyZeldaLullaby_01": "Kult ...",
   "OcarinaMelodyZeldaLullaby_02": "Du er flink!",
@@ -47,5 +47,5 @@
   "OcarinaMelodyLightPrelude_02": "Du er flink!",
   "OcarinaMelodyScarecrowSong_00": "Mystisk ...",
   "OcarinaMelodyScarecrowSong_01": "Interessant.",
-  "OcarinaMelodyScarecrowSong_02": "Er den selvkomponert?"
+  "OcarinaMelodyScarecrowSong_02": "Har du laget den selv?"
 }

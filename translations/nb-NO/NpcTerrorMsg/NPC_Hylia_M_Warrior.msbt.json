@@ -4,8 +4,8 @@
   "TerrorSword_00": "{tag:4.0:090053757270726973655300}Hæ?!",
   "TerrorSword_01": "{tag:4.0:090053757270726973654d00}Behersk deg!",
   "TerrorSword_02": "{tag:4.0:090053757270726973655300}Hei!",
-  "TerrorArrow_00": "{tag:4.0:090053757270726973655300}Oi, whoa!",
-  "TerrorArrow_01": "{tag:4.0:090053757270726973655300}Du ville ikke våge!",
+  "TerrorArrow_00": "{tag:4.0:090053757270726973655300}Oi, oi!",
+  "TerrorArrow_01": "{tag:4.0:090053757270726973655300}Du tør ikke!",
   "TerrorArrow_02": "{tag:4.0:090053757270726973655300}Slutt med det!",
   "TerrorFire_00": "{tag:4.0:090053757270726973654c00}Varmt, varmt, varmt!",
   "TerrorFire_01": "{tag:4.0:090053757270726973654c00}Så vaaarmt!",
@@ -55,5 +55,5 @@
   "SongOfTheStorm_SensorHit_End_Npc_Hylia_M_00": "Er det over?",
   "SongOfTheStorm_SensorHit_End_Npc_Hylia_M_01": "Hva var det?",
   "SongOfTheStorm_SensorHit_End_Npc_Hylia_M_02": "Var det en storm?!",
-  "SongOfTheStorm_SensorHit_End_Npc_Hylia_M_03": "Hva var det som nettopp skjedde?"
+  "SongOfTheStorm_SensorHit_End_Npc_Hylia_M_03": "Hva var det som skjedde nå?"
 }

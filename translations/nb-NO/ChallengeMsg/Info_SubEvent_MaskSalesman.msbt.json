@@ -4,7 +4,7 @@
   "UntilRentMaskOfKeaton_NextAction": "Lån en {tag:0.3:0000}maske{tag:0.3:ffff}.",
   "Step01_Hint": "Link har lånt en Keaton-maske i Den glade\nmaskebutikken i Slottsbyen. Nå må han selge\nmasken og gi selgeren pengene.",
   "Step01_Hint_NextAction": "Finn {tag:0.3:0000}noen som vil ha Keaton-masken{tag:0.3:ffff}.",
-  "Step01": "Link må selge Keaton-masken og gi maskeselgeren\npengene. Ifølge en mann som følger med på moten,\ner masken populær blant barn og fedre i arbeid.",
+  "Step01": "Link må finne en kjøper til Keaton-masken og gi\nmaskeselgeren pengene. En mann som følger med på\nmoten, sier at masken er populær blant barn og fedre\nsom er på jobb.",
   "Step01_NextAction": "Finn {tag:0.3:0000}noen som vil ha Keaton-masken{tag:0.3:ffff}.",
   "Step02": "Portvakten i Kakariko kjøpte Keaton-masken til\nbarnet sitt. Nå må Link betale maskeselgeren.",
   "Step02_NextAction": "Gi {tag:0.3:0000}maskeselgeren{tag:0.3:ffff} pengene for Keaton-masken.",
@@ -22,15 +22,15 @@
   "Step05_Hint_NextAction": "Finn {tag:0.3:0000}noen som vil ha spøkelsesmasken{tag:0.3:ffff}.",
   "Step05": "Link har lånt en spøkelsesmaske. En mann som påstår\nhan følger med på moten, tror folk som holder til\npå mørke, skumle steder, kan like den.",
   "Step05_NextAction": "Finn {tag:0.3:0000}noen som vil ha spøkelsesmasken{tag:0.3:ffff}.",
-  "Step06": "Link solgte spøkelsesmasken til gutten på\ngravlunden i Kakariko. Han gledet seg til å leke\ngravvokter og betalte litt ekstra.",
+  "Step06": "Link solgte spøkelsesmasken til gutten på\ngravplassen i Kakariko. Han gledet seg til å leke\ngravvokter og betalte litt ekstra.",
   "Step06_NextAction": "Gi {tag:0.3:0000}maskeselgeren{tag:0.3:ffff} pengene for spøkelsesmasken.",
   "UntilRentMaskOfBunny": "Link betalte for spøkelsesmasken. Selgeren hadde\nfått inn noe nytt. På hylla lå en søt hette.",
   "UntilRentMaskOfBunny_NextAction": "Lån {tag:0.3:0000}hetta{tag:0.3:ffff}.",
   "Step07_Hint": "Etter å ha solgt spøkelsesmasken lånte Link en søt\nkaninhette. Hvem vil kjøpe en hette med lange ører?",
   "Step07_Hint_NextAction": "Finn {tag:0.3:0000}noen som vil ha kaninhetta{tag:0.3:ffff}.",
-  "Step07": "Link har lånt en kaninhette. Ifølge en mann som\npåstår han følger med på moten, er folk som liker\nå løpe, ofte svært begeistret for kaniner.",
+  "Step07": "Link har lånt en kaninhette. En mann som påstår at\nhan følger med på moten, sier at de som liker å\nløpe, ofte er begeistret for kaniner.",
   "Step07_NextAction": "Finn {tag:0.3:0000}noen som vil ha kaninhetta{tag:0.3:ffff}.",
   "Step08": "Link solgte kaninhetta til en løper som elsker\nkaniner. Han mente ingen kunne stoppe en løper med\nkaninhette og betalte en hel del rupier for den.",
   "Step08_NextAction": "Gi {tag:0.3:0000}maskeselgeren{tag:0.3:ffff} pengene for kaninhetta.",
-  "Complete": "Link gjorde en avtale med innehaveren av Den glade\nmaskebutikken i Slottsbyen.\n\nFørst solgte Link Keaton-masken, så den ene masken\netter den andre. Da han meldte fra om at han hadde\nsolgt kaninhetta, fikk han låne Sannhetsmasken\nsom belønning for å ha solgt alle maskene.\n\nSelgeren lovet at Link ville bli glad av å selge\nalle maskene. Ble han det, tro?"
+  "Complete": "Link gjorde en avtale med innehaveren av Den glade\nmaskebutikken i Slottsbyen.\n\nFørst solgte han Keaton-masken. Så solgte han den\nene masken etter den andre. Da han kom tilbake med\npengene for kaninhetta, fikk han låne Sannhetsmasken\nsom belønning.\n\nSelgeren lovet at Link ville bli glad av å selge\nalle maskene. Ble han det, tro?"
 }

@@ -1,18 +1,18 @@
 {
   "Name": "Katastrofe i Zorariket",
-  "Step00": "Link besøkte Hyliasjøen og fant den uttørket og veien\ntil Zorariket sperret av tykk is. Er Zorariket i\ntrøbbel?",
+  "Step00": "Hyliasjøen hadde tørket ut da Link kom dit, og tykk\nis sperret veien til Zorariket. Er zoraene i fare?",
   "Step00_NextAction": "Undersøk {tag:0.3:0000}Zorariket{tag:0.3:ffff}.",
-  "Step01": "Link kom til Zorariket og fant det innhyllet i en\nuhyggelig kulde, helt annerledes enn for sju år\nsiden. Hva kunne ha skjedd?",
+  "Step01": "En uhyggelig kulde lå over Zorariket da Link kom\nfram. Her var det helt annerledes for sju år siden.\nHva kan ha skjedd?",
   "Step01_NextAction": "Undersøk hva som har skjedd i {tag:0.3:0000}Zorariket{tag:0.3:ffff}.",
-  "Step03": "Zorariket var innhyllet i en uhyggelig kulde. Link\nfulgte den iskalde luftstrømmen inn i riket og fant\nut at den kom fra Ishulen.",
+  "Step03": "En uhyggelig kulde lå over Zorariket. Link fulgte\nden iskalde trekken tilbake til kilden. Den kom fra\nIshulen.",
   "Step03_NextAction": "Undersøk {tag:0.3:0000}Ishulen{tag:0.3:ffff}.",
-  "Step04": "Dypt inne i Ishulen sa Sheik til Link «Det er\nmonsteret i Vanntempelet som har fått Zorariket til å\nfryse.» Der trenger han evnene til en zora. «Snakk\nmed kong Zora for å få hjelp», sa Sheik.",
+  "Step04": "«Det er uhyret i Vanntempelet som har fått Zorariket\ntil å fryse til is», sa Sheik dypt inne i Ishulen. I\ntempelet trenger Link evnene til en zora. «Be kong\nZora om hjelp», rådet Sheik ham til.",
   "Step04_NextAction": "Møt {tag:0.3:0000}kong Zora{tag:0.3:ffff}.",
-  "Step05": "Link reddet kong Zora fra isen. Ifølge Sheik, som\nLink møtte i Ishulen, ville Vannets serenade føre\nLink «til Vanntempelets område». Der ville Link finne\nårsaken til isen som dekker Zorariket.",
+  "Step05": "Link befridde kong Zora fra isen. I Ishulen hadde\nSheik fortalt ham at Vannets serenade ville føre ham\ntil området ved Vanntempelet. Der skulle Link finne\nårsaken til at isen la seg over Zorariket.",
   "Step05_NextAction": "Dra til {tag:0.3:0000}Vanntempelet{tag:0.3:ffff}.",
-  "Step06": "Sheik sa «Det er monsteret i Vanntempelet som har\nfått Zorariket til å fryse.» Med jernstøvlene han\nfikk i Ishulen, kom Link inn i tempelet fra bunnen av\nHyliasjøen.",
+  "Step06": "«Det er uhyret i Vanntempelet som har fått Zorariket\ntil å fryse til is», sa Sheik. Med jernstøvlene fra\nIshulen tok Link seg inn i tempelet fra bunnen av\nHyliasjøen.",
   "Step06_NextAction": "Utforsk {tag:0.3:0000}Vanntempelet{tag:0.3:ffff}.",
-  "Step07": "Sheik sa «Det er monsteret i Vanntempelet som har\nfått Zorariket til å fryse.» Der inne møtte Link Ruto\nigjen. Hun sa «Jeg ber deg, som din trolovede, vær så\nsnill, hjelp meg igjen.»",
+  "Step07": "«Det er uhyret i Vanntempelet som har fått Zorariket\ntil å fryse til is», sa Sheik. Inne i tempelet møtte\nLink Ruto igjen. «Som din trolovede ber jeg deg ...\nVær så snill, hjelp meg enda en gang.»",
   "Step07_NextAction": "Utforsk {tag:0.3:0000}Vanntempelet{tag:0.3:ffff}.",
-  "Complete": "Zorariket frøs til og fanget zoraene i isen. Link\nfulgte kulden til Ishulen, der Sheik fortalte ham at\net monster i Vanntempelet var skyld i det. Etter\nseieren over monsteret Morpha i tempelet våknet Ruto\nsom Vannets vokter og ventet på Link i De vises sal.\nHun betrodde Link Vannets medaljong og sa «Vær så\nsnill, hvis du ser Sheik, takk ham fra meg. Nå er det\nopp til deg ... Link.»"
+  "Complete": "Zorariket frøs til, og zoraene ble fanget i isen.\nLink fulgte kulden til Ishulen, der Sheik fortalte\nat et uhyre i Vanntempelet hadde skylden.\n\nDa Link beseiret uhyret Morpha i tempelet, våknet\nRuto som Vannets vokter. Hun ventet på Link i De\nvises sal.\n\n«Hvis du ser Sheik, må du takke ham fra meg», sa hun\nog betrodde Link Vannets medaljong. «Nå er det opp\ntil deg ... Link.»"
 }
